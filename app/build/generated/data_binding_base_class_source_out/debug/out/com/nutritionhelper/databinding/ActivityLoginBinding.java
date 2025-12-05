@@ -5,11 +5,11 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.cardview.widget.CardView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
@@ -28,13 +28,13 @@ public final class ActivityLoginBinding implements ViewBinding {
   public final Button btnLogin;
 
   @NonNull
-  public final CardView cardLogo;
-
-  @NonNull
   public final TextInputEditText etEmail;
 
   @NonNull
   public final TextInputEditText etPassword;
+
+  @NonNull
+  public final ImageView ivLogo;
 
   @NonNull
   public final LinearLayout llRegistration;
@@ -52,15 +52,15 @@ public final class ActivityLoginBinding implements ViewBinding {
   public final TextView tvRegister;
 
   private ActivityLoginBinding(@NonNull ConstraintLayout rootView, @NonNull Button btnLogin,
-      @NonNull CardView cardLogo, @NonNull TextInputEditText etEmail,
-      @NonNull TextInputEditText etPassword, @NonNull LinearLayout llRegistration,
+      @NonNull TextInputEditText etEmail, @NonNull TextInputEditText etPassword,
+      @NonNull ImageView ivLogo, @NonNull LinearLayout llRegistration,
       @NonNull TextInputLayout tilEmail, @NonNull TextInputLayout tilPassword,
       @NonNull TextView tvForgotPassword, @NonNull TextView tvRegister) {
     this.rootView = rootView;
     this.btnLogin = btnLogin;
-    this.cardLogo = cardLogo;
     this.etEmail = etEmail;
     this.etPassword = etPassword;
+    this.ivLogo = ivLogo;
     this.llRegistration = llRegistration;
     this.tilEmail = tilEmail;
     this.tilPassword = tilPassword;
@@ -101,12 +101,6 @@ public final class ActivityLoginBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.cardLogo;
-      CardView cardLogo = ViewBindings.findChildViewById(rootView, id);
-      if (cardLogo == null) {
-        break missingId;
-      }
-
       id = R.id.etEmail;
       TextInputEditText etEmail = ViewBindings.findChildViewById(rootView, id);
       if (etEmail == null) {
@@ -116,6 +110,12 @@ public final class ActivityLoginBinding implements ViewBinding {
       id = R.id.etPassword;
       TextInputEditText etPassword = ViewBindings.findChildViewById(rootView, id);
       if (etPassword == null) {
+        break missingId;
+      }
+
+      id = R.id.ivLogo;
+      ImageView ivLogo = ViewBindings.findChildViewById(rootView, id);
+      if (ivLogo == null) {
         break missingId;
       }
 
@@ -149,8 +149,8 @@ public final class ActivityLoginBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityLoginBinding((ConstraintLayout) rootView, btnLogin, cardLogo, etEmail,
-          etPassword, llRegistration, tilEmail, tilPassword, tvForgotPassword, tvRegister);
+      return new ActivityLoginBinding((ConstraintLayout) rootView, btnLogin, etEmail, etPassword,
+          ivLogo, llRegistration, tilEmail, tilPassword, tvForgotPassword, tvRegister);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

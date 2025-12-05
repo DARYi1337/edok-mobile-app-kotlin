@@ -13,7 +13,6 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.cardview.widget.CardView;
 import androidx.core.widget.NestedScrollView;
-import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.nutritionhelper.R;
@@ -35,6 +34,9 @@ public final class FragmentTrackerBinding implements ViewBinding {
   public final ImageView ivAvatar;
 
   @NonNull
+  public final LinearLayout llFoodItems;
+
+  @NonNull
   public final LinearLayout llHeader;
 
   @NonNull
@@ -44,24 +46,34 @@ public final class FragmentTrackerBinding implements ViewBinding {
   public final ProgressBar progressCalories;
 
   @NonNull
-  public final RecyclerView rvFoodItems;
+  public final ProgressBar progressCarbs;
+
+  @NonNull
+  public final ProgressBar progressFats;
+
+  @NonNull
+  public final ProgressBar progressProtein;
 
   @NonNull
   public final TextView tvRecentlyLogged;
 
   private FragmentTrackerBinding(@NonNull NestedScrollView rootView, @NonNull CardView cardCalories,
       @NonNull HorizontalScrollView hsvDateSelector, @NonNull ImageView ivAvatar,
-      @NonNull LinearLayout llHeader, @NonNull LinearLayout llMacronutrients,
-      @NonNull ProgressBar progressCalories, @NonNull RecyclerView rvFoodItems,
-      @NonNull TextView tvRecentlyLogged) {
+      @NonNull LinearLayout llFoodItems, @NonNull LinearLayout llHeader,
+      @NonNull LinearLayout llMacronutrients, @NonNull ProgressBar progressCalories,
+      @NonNull ProgressBar progressCarbs, @NonNull ProgressBar progressFats,
+      @NonNull ProgressBar progressProtein, @NonNull TextView tvRecentlyLogged) {
     this.rootView = rootView;
     this.cardCalories = cardCalories;
     this.hsvDateSelector = hsvDateSelector;
     this.ivAvatar = ivAvatar;
+    this.llFoodItems = llFoodItems;
     this.llHeader = llHeader;
     this.llMacronutrients = llMacronutrients;
     this.progressCalories = progressCalories;
-    this.rvFoodItems = rvFoodItems;
+    this.progressCarbs = progressCarbs;
+    this.progressFats = progressFats;
+    this.progressProtein = progressProtein;
     this.tvRecentlyLogged = tvRecentlyLogged;
   }
 
@@ -110,6 +122,12 @@ public final class FragmentTrackerBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.llFoodItems;
+      LinearLayout llFoodItems = ViewBindings.findChildViewById(rootView, id);
+      if (llFoodItems == null) {
+        break missingId;
+      }
+
       id = R.id.llHeader;
       LinearLayout llHeader = ViewBindings.findChildViewById(rootView, id);
       if (llHeader == null) {
@@ -128,9 +146,21 @@ public final class FragmentTrackerBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.rvFoodItems;
-      RecyclerView rvFoodItems = ViewBindings.findChildViewById(rootView, id);
-      if (rvFoodItems == null) {
+      id = R.id.progressCarbs;
+      ProgressBar progressCarbs = ViewBindings.findChildViewById(rootView, id);
+      if (progressCarbs == null) {
+        break missingId;
+      }
+
+      id = R.id.progressFats;
+      ProgressBar progressFats = ViewBindings.findChildViewById(rootView, id);
+      if (progressFats == null) {
+        break missingId;
+      }
+
+      id = R.id.progressProtein;
+      ProgressBar progressProtein = ViewBindings.findChildViewById(rootView, id);
+      if (progressProtein == null) {
         break missingId;
       }
 
@@ -141,7 +171,8 @@ public final class FragmentTrackerBinding implements ViewBinding {
       }
 
       return new FragmentTrackerBinding((NestedScrollView) rootView, cardCalories, hsvDateSelector,
-          ivAvatar, llHeader, llMacronutrients, progressCalories, rvFoodItems, tvRecentlyLogged);
+          ivAvatar, llFoodItems, llHeader, llMacronutrients, progressCalories, progressCarbs,
+          progressFats, progressProtein, tvRecentlyLogged);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

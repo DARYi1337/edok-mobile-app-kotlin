@@ -23,40 +23,7 @@ public final class ActivityConfirmationCodeBinding implements ViewBinding {
   private final ConstraintLayout rootView;
 
   @NonNull
-  public final Button btnBackspace;
-
-  @NonNull
   public final Button btnContinue;
-
-  @NonNull
-  public final Button btnKey0;
-
-  @NonNull
-  public final Button btnKey1;
-
-  @NonNull
-  public final Button btnKey2;
-
-  @NonNull
-  public final Button btnKey3;
-
-  @NonNull
-  public final Button btnKey4;
-
-  @NonNull
-  public final Button btnKey5;
-
-  @NonNull
-  public final Button btnKey6;
-
-  @NonNull
-  public final Button btnKey7;
-
-  @NonNull
-  public final Button btnKey8;
-
-  @NonNull
-  public final Button btnKey9;
 
   @NonNull
   public final EditText etCode1;
@@ -74,9 +41,6 @@ public final class ActivityConfirmationCodeBinding implements ViewBinding {
   public final LinearLayout llCodeInputs;
 
   @NonNull
-  public final LinearLayout llKeypad;
-
-  @NonNull
   public final TextView tvSendAgain;
 
   @NonNull
@@ -86,32 +50,16 @@ public final class ActivityConfirmationCodeBinding implements ViewBinding {
   public final TextView tvTitle;
 
   private ActivityConfirmationCodeBinding(@NonNull ConstraintLayout rootView,
-      @NonNull Button btnBackspace, @NonNull Button btnContinue, @NonNull Button btnKey0,
-      @NonNull Button btnKey1, @NonNull Button btnKey2, @NonNull Button btnKey3,
-      @NonNull Button btnKey4, @NonNull Button btnKey5, @NonNull Button btnKey6,
-      @NonNull Button btnKey7, @NonNull Button btnKey8, @NonNull Button btnKey9,
-      @NonNull EditText etCode1, @NonNull EditText etCode2, @NonNull EditText etCode3,
-      @NonNull EditText etCode4, @NonNull LinearLayout llCodeInputs, @NonNull LinearLayout llKeypad,
+      @NonNull Button btnContinue, @NonNull EditText etCode1, @NonNull EditText etCode2,
+      @NonNull EditText etCode3, @NonNull EditText etCode4, @NonNull LinearLayout llCodeInputs,
       @NonNull TextView tvSendAgain, @NonNull TextView tvSubtitle, @NonNull TextView tvTitle) {
     this.rootView = rootView;
-    this.btnBackspace = btnBackspace;
     this.btnContinue = btnContinue;
-    this.btnKey0 = btnKey0;
-    this.btnKey1 = btnKey1;
-    this.btnKey2 = btnKey2;
-    this.btnKey3 = btnKey3;
-    this.btnKey4 = btnKey4;
-    this.btnKey5 = btnKey5;
-    this.btnKey6 = btnKey6;
-    this.btnKey7 = btnKey7;
-    this.btnKey8 = btnKey8;
-    this.btnKey9 = btnKey9;
     this.etCode1 = etCode1;
     this.etCode2 = etCode2;
     this.etCode3 = etCode3;
     this.etCode4 = etCode4;
     this.llCodeInputs = llCodeInputs;
-    this.llKeypad = llKeypad;
     this.tvSendAgain = tvSendAgain;
     this.tvSubtitle = tvSubtitle;
     this.tvTitle = tvTitle;
@@ -144,75 +92,9 @@ public final class ActivityConfirmationCodeBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.btnBackspace;
-      Button btnBackspace = ViewBindings.findChildViewById(rootView, id);
-      if (btnBackspace == null) {
-        break missingId;
-      }
-
       id = R.id.btnContinue;
       Button btnContinue = ViewBindings.findChildViewById(rootView, id);
       if (btnContinue == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey0;
-      Button btnKey0 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey0 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey1;
-      Button btnKey1 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey1 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey2;
-      Button btnKey2 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey2 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey3;
-      Button btnKey3 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey3 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey4;
-      Button btnKey4 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey4 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey5;
-      Button btnKey5 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey5 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey6;
-      Button btnKey6 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey6 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey7;
-      Button btnKey7 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey7 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey8;
-      Button btnKey8 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey8 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnKey9;
-      Button btnKey9 = ViewBindings.findChildViewById(rootView, id);
-      if (btnKey9 == null) {
         break missingId;
       }
 
@@ -246,12 +128,6 @@ public final class ActivityConfirmationCodeBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.llKeypad;
-      LinearLayout llKeypad = ViewBindings.findChildViewById(rootView, id);
-      if (llKeypad == null) {
-        break missingId;
-      }
-
       id = R.id.tvSendAgain;
       TextView tvSendAgain = ViewBindings.findChildViewById(rootView, id);
       if (tvSendAgain == null) {
@@ -270,10 +146,8 @@ public final class ActivityConfirmationCodeBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityConfirmationCodeBinding((ConstraintLayout) rootView, btnBackspace,
-          btnContinue, btnKey0, btnKey1, btnKey2, btnKey3, btnKey4, btnKey5, btnKey6, btnKey7,
-          btnKey8, btnKey9, etCode1, etCode2, etCode3, etCode4, llCodeInputs, llKeypad, tvSendAgain,
-          tvSubtitle, tvTitle);
+      return new ActivityConfirmationCodeBinding((ConstraintLayout) rootView, btnContinue, etCode1,
+          etCode2, etCode3, etCode4, llCodeInputs, tvSendAgain, tvSubtitle, tvTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

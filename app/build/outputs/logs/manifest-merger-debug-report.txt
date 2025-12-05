@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-53:12
-INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-53:12
-INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-53:12
-INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-53:12
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-55:12
+INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-55:12
+INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-55:12
+INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:2:1-55:12
 MERGED from [androidx.databinding:viewbinding:8.2.0] C:\Users\lexa\.gradle\caches\transforms-3\b84f43d62ca81a8b38dea5fd323d8e45\transformed\jetified-viewbinding-8.2.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.navigation:navigation-common:2.7.6] C:\Users\lexa\.gradle\caches\transforms-3\262ae6c23a3af364621c3177850012f9\transformed\navigation-common-2.7.6\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] C:\Users\lexa\.gradle\caches\transforms-3\94ae3459fca4b31ec2e37ea02fbd65a1\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
@@ -94,8 +94,8 @@ ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:7:5-84
 	android:name
 		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:7:19-57
 application
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:9:5-51:19
-INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:9:5-51:19
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:9:5-53:19
+INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:9:5-53:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\lexa\.gradle\caches\transforms-3\184958b59b0b0fbc0694ac3308e227ed\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\lexa\.gradle\caches\transforms-3\184958b59b0b0fbc0694ac3308e227ed\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\lexa\.gradle\caches\transforms-3\415b44dba470347148fe7836a27170ec\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -137,59 +137,63 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lexa\.gradle\cache
 	android:theme
 		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:15:9-53
 activity#com.nutritionhelper.ui.auth.LoginActivity
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:18:9-25:20
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:18:9-27:20
+	android:windowSoftInputMode
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:22:13-55
 	android:exported
 		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:20:13-36
+	android:theme
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:21:13-69
 	android:name
 		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:19:13-50
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:21:13-24:29
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:23:13-26:29
 action#android.intent.action.MAIN
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:22:17-69
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:24:17-69
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:22:25-66
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:24:25-66
 category#android.intent.category.LAUNCHER
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:23:17-77
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:25:17-77
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:23:27-74
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:25:27-74
 activity#com.nutritionhelper.ui.main.MainActivity
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:27:9-29:40
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:29:9-31:40
 	android:exported
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:29:13-37
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:31:13-37
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:28:13-49
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:30:13-49
 activity#com.nutritionhelper.ui.camera.CameraActivity
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:31:9-34:52
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:33:9-36:52
 	android:screenOrientation
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:34:13-49
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:36:13-49
 	android:exported
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:33:13-37
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:35:13-37
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:32:13-53
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:34:13-53
 activity#com.nutritionhelper.ui.auth.ConfirmationCodeActivity
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:36:9-38:40
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:38:9-40:40
 	android:exported
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:38:13-37
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:40:13-37
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:37:13-61
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:39:13-61
 activity#com.nutritionhelper.ui.ai.AIAssistantActivity
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:40:9-42:40
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:42:9-44:40
 	android:exported
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:42:13-37
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:44:13-37
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:41:13-54
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:43:13-54
 activity#com.nutritionhelper.ui.subscription.SubscriptionActivity
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:44:9-46:40
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:46:9-48:40
 	android:exported
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:46:13-37
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:48:13-37
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:45:13-65
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:47:13-65
 activity#com.nutritionhelper.ui.ai.AIChatActivity
-ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:48:9-50:40
+ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:50:9-52:40
 	android:exported
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:50:13-37
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:52:13-37
 	android:name
-		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:49:13-49
+		ADDED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml:51:13-49
 uses-sdk
 INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from D:\Kotlin Edok\app\src\main\AndroidManifest.xml

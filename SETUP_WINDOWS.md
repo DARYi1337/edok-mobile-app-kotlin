@@ -151,3 +151,4 @@ Once the app is running:
 - All code is in: `app/src/main/java/com/nutritionhelper/`
 - Layouts are in: `app/src/main/res/layout/`
 
+

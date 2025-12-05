@@ -4,7 +4,7 @@
         <shape
             android:shape="ring"
             android:useLevel="false">
-            <solid android:color="@color/light_grey" />
+            <solid android:color="@color/black" />
         </shape>
     </item>
     <item>
@@ -21,4 +21,5 @@
         </rotate>
     </item>
 </layer-list>
+
 

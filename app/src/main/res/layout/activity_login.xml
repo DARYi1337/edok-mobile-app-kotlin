@@ -8,41 +8,19 @@
     android:padding="24dp"
     tools:context=".ui.auth.LoginActivity">
 
-    <!-- Logo Badge -->
-    <androidx.cardview.widget.CardView
-        android:id="@+id/cardLogo"
-        android:layout_width="wrap_content"
+    <!-- Logo (Centered Top) -->
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="160dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="80dp"
-        app:cardBackgroundColor="@color/dark_grey"
-        app:cardCornerRadius="12dp"
-        app:cardElevation="0dp"
+        android:layout_marginTop="110dp"
+        android:src="@drawable/logo_full"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:contentDescription="Логотип Едок"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
-
-        <LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="16dp">
-
-            <View
-                android:layout_width="24dp"
-                android:layout_height="24dp"
-                android:background="@drawable/logo_oval" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="12dp"
-                android:text="ЕДОК"
-                android:textColor="@color/white"
-                android:textSize="20sp"
-                android:textStyle="bold" />
-        </LinearLayout>
-    </androidx.cardview.widget.CardView>
+        app:layout_constraintTop_toTopOf="parent" />
 
     <!-- Email Input -->
     <com.google.android.material.textfield.TextInputLayout
@@ -58,7 +36,7 @@
         app:boxCornerRadiusBottomEnd="8dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/cardLogo">
+        app:layout_constraintTop_toBottomOf="@+id/ivLogo">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etEmail"

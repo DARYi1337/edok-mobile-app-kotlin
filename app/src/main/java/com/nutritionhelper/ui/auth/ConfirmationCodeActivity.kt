@@ -32,7 +32,6 @@ class ConfirmationCodeActivity : AppCompatActivity() {
         binding.tvSubtitle.text = getString(R.string.code_sent_to, email)
 
         setupCodeInputs()
-        setupKeypad()
         
         binding.btnContinue.setOnClickListener {
             val intent = Intent(this, com.nutritionhelper.ui.main.MainActivity::class.java)
@@ -59,32 +58,5 @@ class ConfirmationCodeActivity : AppCompatActivity() {
         }
     }
 
-    private fun setupKeypad() {
-        val numberButtons = listOf(
-            binding.btnKey1, binding.btnKey2, binding.btnKey3,
-            binding.btnKey4, binding.btnKey5, binding.btnKey6,
-            binding.btnKey7, binding.btnKey8, binding.btnKey9,
-            binding.btnKey0
-        )
-
-        numberButtons.forEach { button ->
-            button.setOnClickListener {
-                val focusedInput = codeInputs.firstOrNull { it.hasFocus() } ?: codeInputs[0]
-                if (focusedInput.text.isEmpty()) {
-                    focusedInput.setText(button.text)
-                    val currentIndex = codeInputs.indexOf(focusedInput)
-                    if (currentIndex < codeInputs.size - 1) {
-                        codeInputs[currentIndex + 1].requestFocus()
-                    }
-                }
-            }
-        }
-
-        binding.btnBackspace.setOnClickListener {
-            val focusedInput = codeInputs.lastOrNull { it.text.isNotEmpty() } ?: codeInputs.last()
-            focusedInput.text.clear()
-            focusedInput.requestFocus()
-        }
-    }
 }
 

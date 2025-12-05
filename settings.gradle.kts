@@ -17,3 +17,4 @@ dependencyResolutionManagement {
 rootProject.name = "NutritionHelper"
 include(":app")
 
+

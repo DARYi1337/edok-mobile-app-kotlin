@@ -74,3 +74,4 @@ Once sync succeeds:
 3. Try creating a new project and comparing Gradle versions
 4. Check Android Studio logs: **Help → Show Log in Explorer**
 
+

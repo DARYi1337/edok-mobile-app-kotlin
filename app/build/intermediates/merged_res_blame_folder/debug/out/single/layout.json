@@ -1,58 +1,46 @@
 [
     {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_settings.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_settings.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_subscription.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/activity_subscription.xml"
     },
     {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_main.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_main.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_camera.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/activity_camera.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_ai_assistant.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/activity_ai_assistant.xml"
     },
     {
         "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_confirmation_code.xml",
         "source": "com.nutritionhelper.app-main-55:/layout/activity_confirmation_code.xml"
     },
     {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_aggregator.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_aggregator.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_aggregator.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_aggregator.xml"
     },
     {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_camera.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_camera.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_calculator.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_calculator.xml"
     },
     {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_ai_chat.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_ai_chat.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_main.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_confirmation_code.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_confirmation_code.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_settings.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_settings.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_subscription.xml",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_subscription.xml"
-    },
-    {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_login.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_login.xml"
-    },
-    {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_ai_assistant.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_ai_assistant.xml"
-    },
-    {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_subscription.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_subscription.xml"
-    },
-    {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_tracker.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_tracker.xml"
-    },
-    {
-        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_calculator.xml",
-        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_calculator.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_tracker.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_tracker.xml"
     },
     {
         "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_login.xml",
         "source": "com.nutritionhelper.app-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_ai_chat.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/activity_ai_chat.xml"
     }
 ]

@@ -34,7 +34,9 @@
         android:theme="@style/Theme.NutritionHelper" >
         <activity
             android:name="com.nutritionhelper.ui.auth.LoginActivity"
-            android:exported="true" >
+            android:exported="true"
+            android:theme="@style/Theme.NutritionHelper.NoActionBar"
+            android:windowSoftInputMode="adjustResize" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 

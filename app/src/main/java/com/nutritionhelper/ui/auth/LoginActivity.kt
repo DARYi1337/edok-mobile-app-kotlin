@@ -16,7 +16,9 @@ class LoginActivity : AppCompatActivity() {
 
         binding.btnLogin.setOnClickListener {
             // Navigate to confirmation code screen
+            val email = binding.etEmail.text.toString().trim()
             val intent = Intent(this, ConfirmationCodeActivity::class.java)
+            intent.putExtra("email", email)
             startActivity(intent)
         }
 
