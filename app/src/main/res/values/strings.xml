@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Едок</string>
+    
+    <!-- Auth -->
+    <string name="login">Войти</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="register">Зарегистрируйтесь</string>
+    
+    <!-- Confirmation Code -->
+    <string name="enter_confirmation_code">Введите код подтверждения</string>
+    <string name="code_sent_to">4-значный код отправлен на адрес %1$s</string>
+    <string name="send_again">Отправить повторно</string>
+    <string name="continue_text">Продолжить</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_ai_assistant">Аі помощник</string>
+    
+    <!-- Tracker -->
+    <string name="calories">Каллорий</string>
+    <string name="daily_norm">Суточная норма</string>
+    <string name="protein">Белок</string>
+    <string name="carbohydrates">Углеводы</string>
+    <string name="fats">Жиры</string>
+    <string name="recently_logged">Недавно загруженное</string>
+    
+    <!-- AI Assistant -->
+    <string name="ai_assistant_title">Едок AI</string>
+    <string name="how_can_i_help">Как я могу помочь вам сегодня?</string>
+    <string name="create_diet_placeholder">Составь рацион на завтра</string>
+    <string name="calories_quick">Каллории</string>
+    <string name="documents_quick">Документы</string>
+    <string name="sport_quick">Спорт</string>
+    <string name="new_chat">Новый чат</string>
+    <string name="automation">Автоматизация</string>
+    <string name="all">Все</string>
+    <string name="workout">Тренировка</string>
+    <string name="workout_description">Сгенерируй мне персональную тренировку</string>
+    <string name="generate">Генерировать</string>
+    <string name="diet_generation">Генерация рациона</string>
+    <string name="diet_generation_description">Сгенерируй мне рацион по моим параметрам</string>
+    
+    <!-- Camera -->
+    <string name="scan">Отсканировать</string>
+    
+    <!-- Subscription -->
+    <string name="choose_plan">Выберите свой план</string>
+    <string name="trial_subtitle">И получите 7 дней пробной подписки</string>
+    <string name="annually">Ежегодно</string>
+    <string name="monthly">Ежемесячно</string>
+    <string name="discount">-20% Скидка</string>
+    <string name="every_year">каждый год</string>
+    <string name="every_month">каждый месяц</string>
+    <string name="you_will_get">Вы получите:</string>
+    <string name="feature_photo_analysis">Анализ блюд по фото без лимитов</string>
+    <string name="feature_analytics">Расширенная аналитика питания</string>
+    <string name="feature_support">Приоритетная поддержка</string>
+    <string name="subscribe">Оформить</string>
+    
+    <!-- Additional Navigation (for old menu) -->
+    <string name="nav_tracker">Трекер</string>
+    <string name="nav_calculator">Калькулятор</string>
+    <string name="nav_aggregator">Заказ еды</string>
+    <string name="nav_settings">Настройки</string>
+    
+    <!-- Fragment Titles -->
+    <string name="aggregator_title">Заказ еды</string>
+    <string name="calculator_title">Калькулятор калорий</string>
+    <string name="settings_title">Настройки</string>
+</resources>
+
