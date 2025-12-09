@@ -4,6 +4,7 @@ package com.nutritionhelper.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.FrameLayout;
 import android.widget.HorizontalScrollView;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
@@ -12,6 +13,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.cardview.widget.CardView;
+import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.core.widget.NestedScrollView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
@@ -28,10 +30,52 @@ public final class FragmentTrackerBinding implements ViewBinding {
   public final CardView cardCalories;
 
   @NonNull
+  public final CardView cardFood1;
+
+  @NonNull
+  public final CardView cardFood2;
+
+  @NonNull
+  public final CardView cardFood3;
+
+  @NonNull
+  public final LinearLayout dateItem1;
+
+  @NonNull
+  public final LinearLayout dateItem2;
+
+  @NonNull
+  public final LinearLayout dateItem3;
+
+  @NonNull
+  public final LinearLayout dateItem4;
+
+  @NonNull
+  public final LinearLayout dateItem5;
+
+  @NonNull
+  public final LinearLayout dateItem6;
+
+  @NonNull
+  public final LinearLayout dateItem7;
+
+  @NonNull
+  public final FrameLayout dateSelectorContainer;
+
+  @NonNull
   public final HorizontalScrollView hsvDateSelector;
 
   @NonNull
   public final ImageView ivAvatar;
+
+  @NonNull
+  public final ImageView ivFood1;
+
+  @NonNull
+  public final ImageView ivFood2;
+
+  @NonNull
+  public final ImageView ivFood3;
 
   @NonNull
   public final LinearLayout llFoodItems;
@@ -49,31 +93,137 @@ public final class FragmentTrackerBinding implements ViewBinding {
   public final ProgressBar progressCarbs;
 
   @NonNull
+  public final ConstraintLayout progressContainer;
+
+  @NonNull
+  public final ConstraintLayout progressContainerCarbs;
+
+  @NonNull
+  public final ConstraintLayout progressContainerFats;
+
+  @NonNull
   public final ProgressBar progressFats;
 
   @NonNull
   public final ProgressBar progressProtein;
 
   @NonNull
+  public final LinearLayout textContainer;
+
+  @NonNull
+  public final LinearLayout textContainerCarbs;
+
+  @NonNull
+  public final LinearLayout textContainerFats;
+
+  @NonNull
+  public final TextView tvCaloriesValue;
+
+  @NonNull
+  public final TextView tvCarbsValue;
+
+  @NonNull
+  public final TextView tvFatsValue;
+
+  @NonNull
+  public final TextView tvFood1Name;
+
+  @NonNull
+  public final TextView tvFood1Nutrition;
+
+  @NonNull
+  public final TextView tvFood1Weight;
+
+  @NonNull
+  public final TextView tvFood2Name;
+
+  @NonNull
+  public final TextView tvFood2Nutrition;
+
+  @NonNull
+  public final TextView tvFood2Weight;
+
+  @NonNull
+  public final TextView tvFood3Name;
+
+  @NonNull
+  public final TextView tvFood3Nutrition;
+
+  @NonNull
+  public final TextView tvFood3Weight;
+
+  @NonNull
+  public final TextView tvProteinValue;
+
+  @NonNull
   public final TextView tvRecentlyLogged;
 
   private FragmentTrackerBinding(@NonNull NestedScrollView rootView, @NonNull CardView cardCalories,
+      @NonNull CardView cardFood1, @NonNull CardView cardFood2, @NonNull CardView cardFood3,
+      @NonNull LinearLayout dateItem1, @NonNull LinearLayout dateItem2,
+      @NonNull LinearLayout dateItem3, @NonNull LinearLayout dateItem4,
+      @NonNull LinearLayout dateItem5, @NonNull LinearLayout dateItem6,
+      @NonNull LinearLayout dateItem7, @NonNull FrameLayout dateSelectorContainer,
       @NonNull HorizontalScrollView hsvDateSelector, @NonNull ImageView ivAvatar,
+      @NonNull ImageView ivFood1, @NonNull ImageView ivFood2, @NonNull ImageView ivFood3,
       @NonNull LinearLayout llFoodItems, @NonNull LinearLayout llHeader,
       @NonNull LinearLayout llMacronutrients, @NonNull ProgressBar progressCalories,
-      @NonNull ProgressBar progressCarbs, @NonNull ProgressBar progressFats,
-      @NonNull ProgressBar progressProtein, @NonNull TextView tvRecentlyLogged) {
+      @NonNull ProgressBar progressCarbs, @NonNull ConstraintLayout progressContainer,
+      @NonNull ConstraintLayout progressContainerCarbs,
+      @NonNull ConstraintLayout progressContainerFats, @NonNull ProgressBar progressFats,
+      @NonNull ProgressBar progressProtein, @NonNull LinearLayout textContainer,
+      @NonNull LinearLayout textContainerCarbs, @NonNull LinearLayout textContainerFats,
+      @NonNull TextView tvCaloriesValue, @NonNull TextView tvCarbsValue,
+      @NonNull TextView tvFatsValue, @NonNull TextView tvFood1Name,
+      @NonNull TextView tvFood1Nutrition, @NonNull TextView tvFood1Weight,
+      @NonNull TextView tvFood2Name, @NonNull TextView tvFood2Nutrition,
+      @NonNull TextView tvFood2Weight, @NonNull TextView tvFood3Name,
+      @NonNull TextView tvFood3Nutrition, @NonNull TextView tvFood3Weight,
+      @NonNull TextView tvProteinValue, @NonNull TextView tvRecentlyLogged) {
     this.rootView = rootView;
     this.cardCalories = cardCalories;
+    this.cardFood1 = cardFood1;
+    this.cardFood2 = cardFood2;
+    this.cardFood3 = cardFood3;
+    this.dateItem1 = dateItem1;
+    this.dateItem2 = dateItem2;
+    this.dateItem3 = dateItem3;
+    this.dateItem4 = dateItem4;
+    this.dateItem5 = dateItem5;
+    this.dateItem6 = dateItem6;
+    this.dateItem7 = dateItem7;
+    this.dateSelectorContainer = dateSelectorContainer;
     this.hsvDateSelector = hsvDateSelector;
     this.ivAvatar = ivAvatar;
+    this.ivFood1 = ivFood1;
+    this.ivFood2 = ivFood2;
+    this.ivFood3 = ivFood3;
     this.llFoodItems = llFoodItems;
     this.llHeader = llHeader;
     this.llMacronutrients = llMacronutrients;
     this.progressCalories = progressCalories;
     this.progressCarbs = progressCarbs;
+    this.progressContainer = progressContainer;
+    this.progressContainerCarbs = progressContainerCarbs;
+    this.progressContainerFats = progressContainerFats;
     this.progressFats = progressFats;
     this.progressProtein = progressProtein;
+    this.textContainer = textContainer;
+    this.textContainerCarbs = textContainerCarbs;
+    this.textContainerFats = textContainerFats;
+    this.tvCaloriesValue = tvCaloriesValue;
+    this.tvCarbsValue = tvCarbsValue;
+    this.tvFatsValue = tvFatsValue;
+    this.tvFood1Name = tvFood1Name;
+    this.tvFood1Nutrition = tvFood1Nutrition;
+    this.tvFood1Weight = tvFood1Weight;
+    this.tvFood2Name = tvFood2Name;
+    this.tvFood2Nutrition = tvFood2Nutrition;
+    this.tvFood2Weight = tvFood2Weight;
+    this.tvFood3Name = tvFood3Name;
+    this.tvFood3Nutrition = tvFood3Nutrition;
+    this.tvFood3Weight = tvFood3Weight;
+    this.tvProteinValue = tvProteinValue;
     this.tvRecentlyLogged = tvRecentlyLogged;
   }
 
@@ -110,6 +260,72 @@ public final class FragmentTrackerBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.cardFood1;
+      CardView cardFood1 = ViewBindings.findChildViewById(rootView, id);
+      if (cardFood1 == null) {
+        break missingId;
+      }
+
+      id = R.id.cardFood2;
+      CardView cardFood2 = ViewBindings.findChildViewById(rootView, id);
+      if (cardFood2 == null) {
+        break missingId;
+      }
+
+      id = R.id.cardFood3;
+      CardView cardFood3 = ViewBindings.findChildViewById(rootView, id);
+      if (cardFood3 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateItem1;
+      LinearLayout dateItem1 = ViewBindings.findChildViewById(rootView, id);
+      if (dateItem1 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateItem2;
+      LinearLayout dateItem2 = ViewBindings.findChildViewById(rootView, id);
+      if (dateItem2 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateItem3;
+      LinearLayout dateItem3 = ViewBindings.findChildViewById(rootView, id);
+      if (dateItem3 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateItem4;
+      LinearLayout dateItem4 = ViewBindings.findChildViewById(rootView, id);
+      if (dateItem4 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateItem5;
+      LinearLayout dateItem5 = ViewBindings.findChildViewById(rootView, id);
+      if (dateItem5 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateItem6;
+      LinearLayout dateItem6 = ViewBindings.findChildViewById(rootView, id);
+      if (dateItem6 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateItem7;
+      LinearLayout dateItem7 = ViewBindings.findChildViewById(rootView, id);
+      if (dateItem7 == null) {
+        break missingId;
+      }
+
+      id = R.id.dateSelectorContainer;
+      FrameLayout dateSelectorContainer = ViewBindings.findChildViewById(rootView, id);
+      if (dateSelectorContainer == null) {
+        break missingId;
+      }
+
       id = R.id.hsvDateSelector;
       HorizontalScrollView hsvDateSelector = ViewBindings.findChildViewById(rootView, id);
       if (hsvDateSelector == null) {
@@ -119,6 +335,24 @@ public final class FragmentTrackerBinding implements ViewBinding {
       id = R.id.ivAvatar;
       ImageView ivAvatar = ViewBindings.findChildViewById(rootView, id);
       if (ivAvatar == null) {
+        break missingId;
+      }
+
+      id = R.id.ivFood1;
+      ImageView ivFood1 = ViewBindings.findChildViewById(rootView, id);
+      if (ivFood1 == null) {
+        break missingId;
+      }
+
+      id = R.id.ivFood2;
+      ImageView ivFood2 = ViewBindings.findChildViewById(rootView, id);
+      if (ivFood2 == null) {
+        break missingId;
+      }
+
+      id = R.id.ivFood3;
+      ImageView ivFood3 = ViewBindings.findChildViewById(rootView, id);
+      if (ivFood3 == null) {
         break missingId;
       }
 
@@ -152,6 +386,24 @@ public final class FragmentTrackerBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.progressContainer;
+      ConstraintLayout progressContainer = ViewBindings.findChildViewById(rootView, id);
+      if (progressContainer == null) {
+        break missingId;
+      }
+
+      id = R.id.progressContainerCarbs;
+      ConstraintLayout progressContainerCarbs = ViewBindings.findChildViewById(rootView, id);
+      if (progressContainerCarbs == null) {
+        break missingId;
+      }
+
+      id = R.id.progressContainerFats;
+      ConstraintLayout progressContainerFats = ViewBindings.findChildViewById(rootView, id);
+      if (progressContainerFats == null) {
+        break missingId;
+      }
+
       id = R.id.progressFats;
       ProgressBar progressFats = ViewBindings.findChildViewById(rootView, id);
       if (progressFats == null) {
@@ -164,15 +416,117 @@ public final class FragmentTrackerBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.textContainer;
+      LinearLayout textContainer = ViewBindings.findChildViewById(rootView, id);
+      if (textContainer == null) {
+        break missingId;
+      }
+
+      id = R.id.textContainerCarbs;
+      LinearLayout textContainerCarbs = ViewBindings.findChildViewById(rootView, id);
+      if (textContainerCarbs == null) {
+        break missingId;
+      }
+
+      id = R.id.textContainerFats;
+      LinearLayout textContainerFats = ViewBindings.findChildViewById(rootView, id);
+      if (textContainerFats == null) {
+        break missingId;
+      }
+
+      id = R.id.tvCaloriesValue;
+      TextView tvCaloriesValue = ViewBindings.findChildViewById(rootView, id);
+      if (tvCaloriesValue == null) {
+        break missingId;
+      }
+
+      id = R.id.tvCarbsValue;
+      TextView tvCarbsValue = ViewBindings.findChildViewById(rootView, id);
+      if (tvCarbsValue == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFatsValue;
+      TextView tvFatsValue = ViewBindings.findChildViewById(rootView, id);
+      if (tvFatsValue == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood1Name;
+      TextView tvFood1Name = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood1Name == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood1Nutrition;
+      TextView tvFood1Nutrition = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood1Nutrition == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood1Weight;
+      TextView tvFood1Weight = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood1Weight == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood2Name;
+      TextView tvFood2Name = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood2Name == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood2Nutrition;
+      TextView tvFood2Nutrition = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood2Nutrition == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood2Weight;
+      TextView tvFood2Weight = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood2Weight == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood3Name;
+      TextView tvFood3Name = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood3Name == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood3Nutrition;
+      TextView tvFood3Nutrition = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood3Nutrition == null) {
+        break missingId;
+      }
+
+      id = R.id.tvFood3Weight;
+      TextView tvFood3Weight = ViewBindings.findChildViewById(rootView, id);
+      if (tvFood3Weight == null) {
+        break missingId;
+      }
+
+      id = R.id.tvProteinValue;
+      TextView tvProteinValue = ViewBindings.findChildViewById(rootView, id);
+      if (tvProteinValue == null) {
+        break missingId;
+      }
+
       id = R.id.tvRecentlyLogged;
       TextView tvRecentlyLogged = ViewBindings.findChildViewById(rootView, id);
       if (tvRecentlyLogged == null) {
         break missingId;
       }
 
-      return new FragmentTrackerBinding((NestedScrollView) rootView, cardCalories, hsvDateSelector,
-          ivAvatar, llFoodItems, llHeader, llMacronutrients, progressCalories, progressCarbs,
-          progressFats, progressProtein, tvRecentlyLogged);
+      return new FragmentTrackerBinding((NestedScrollView) rootView, cardCalories, cardFood1,
+          cardFood2, cardFood3, dateItem1, dateItem2, dateItem3, dateItem4, dateItem5, dateItem6,
+          dateItem7, dateSelectorContainer, hsvDateSelector, ivAvatar, ivFood1, ivFood2, ivFood3,
+          llFoodItems, llHeader, llMacronutrients, progressCalories, progressCarbs,
+          progressContainer, progressContainerCarbs, progressContainerFats, progressFats,
+          progressProtein, textContainer, textContainerCarbs, textContainerFats, tvCaloriesValue,
+          tvCarbsValue, tvFatsValue, tvFood1Name, tvFood1Nutrition, tvFood1Weight, tvFood2Name,
+          tvFood2Nutrition, tvFood2Weight, tvFood3Name, tvFood3Nutrition, tvFood3Weight,
+          tvProteinValue, tvRecentlyLogged);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

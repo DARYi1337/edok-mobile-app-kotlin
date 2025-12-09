@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.ImageView;
 import android.widget.RadioButton;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -13,6 +14,7 @@ import androidx.cardview.widget.CardView;
 import androidx.core.widget.NestedScrollView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.card.MaterialCardView;
 import com.nutritionhelper.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -26,13 +28,16 @@ public final class ActivitySubscriptionBinding implements ViewBinding {
   public final Button btnSubscribe;
 
   @NonNull
-  public final CardView cardAnnual;
+  public final MaterialCardView cardAnnual;
 
   @NonNull
   public final CardView cardFeatures;
 
   @NonNull
-  public final CardView cardMonthly;
+  public final MaterialCardView cardMonthly;
+
+  @NonNull
+  public final ImageView ivAnnualBadge;
 
   @NonNull
   public final RadioButton rbAnnual;
@@ -41,7 +46,22 @@ public final class ActivitySubscriptionBinding implements ViewBinding {
   public final RadioButton rbMonthly;
 
   @NonNull
+  public final TextView tvAnnualDiscount;
+
+  @NonNull
   public final TextView tvFeaturesTitle;
+
+  @NonNull
+  public final TextView tvMonthlyPrice;
+
+  @NonNull
+  public final TextView tvMonthlyTitle;
+
+  @NonNull
+  public final TextView tvNewPrice;
+
+  @NonNull
+  public final TextView tvOldPrice;
 
   @NonNull
   public final TextView tvSubtitle;
@@ -49,20 +69,34 @@ public final class ActivitySubscriptionBinding implements ViewBinding {
   @NonNull
   public final TextView tvTitle;
 
+  @NonNull
+  public final TextView tvTrialLater;
+
   private ActivitySubscriptionBinding(@NonNull NestedScrollView rootView,
-      @NonNull Button btnSubscribe, @NonNull CardView cardAnnual, @NonNull CardView cardFeatures,
-      @NonNull CardView cardMonthly, @NonNull RadioButton rbAnnual, @NonNull RadioButton rbMonthly,
-      @NonNull TextView tvFeaturesTitle, @NonNull TextView tvSubtitle, @NonNull TextView tvTitle) {
+      @NonNull Button btnSubscribe, @NonNull MaterialCardView cardAnnual,
+      @NonNull CardView cardFeatures, @NonNull MaterialCardView cardMonthly,
+      @NonNull ImageView ivAnnualBadge, @NonNull RadioButton rbAnnual,
+      @NonNull RadioButton rbMonthly, @NonNull TextView tvAnnualDiscount,
+      @NonNull TextView tvFeaturesTitle, @NonNull TextView tvMonthlyPrice,
+      @NonNull TextView tvMonthlyTitle, @NonNull TextView tvNewPrice, @NonNull TextView tvOldPrice,
+      @NonNull TextView tvSubtitle, @NonNull TextView tvTitle, @NonNull TextView tvTrialLater) {
     this.rootView = rootView;
     this.btnSubscribe = btnSubscribe;
     this.cardAnnual = cardAnnual;
     this.cardFeatures = cardFeatures;
     this.cardMonthly = cardMonthly;
+    this.ivAnnualBadge = ivAnnualBadge;
     this.rbAnnual = rbAnnual;
     this.rbMonthly = rbMonthly;
+    this.tvAnnualDiscount = tvAnnualDiscount;
     this.tvFeaturesTitle = tvFeaturesTitle;
+    this.tvMonthlyPrice = tvMonthlyPrice;
+    this.tvMonthlyTitle = tvMonthlyTitle;
+    this.tvNewPrice = tvNewPrice;
+    this.tvOldPrice = tvOldPrice;
     this.tvSubtitle = tvSubtitle;
     this.tvTitle = tvTitle;
+    this.tvTrialLater = tvTrialLater;
   }
 
   @Override
@@ -99,7 +133,7 @@ public final class ActivitySubscriptionBinding implements ViewBinding {
       }
 
       id = R.id.cardAnnual;
-      CardView cardAnnual = ViewBindings.findChildViewById(rootView, id);
+      MaterialCardView cardAnnual = ViewBindings.findChildViewById(rootView, id);
       if (cardAnnual == null) {
         break missingId;
       }
@@ -111,8 +145,14 @@ public final class ActivitySubscriptionBinding implements ViewBinding {
       }
 
       id = R.id.cardMonthly;
-      CardView cardMonthly = ViewBindings.findChildViewById(rootView, id);
+      MaterialCardView cardMonthly = ViewBindings.findChildViewById(rootView, id);
       if (cardMonthly == null) {
+        break missingId;
+      }
+
+      id = R.id.ivAnnualBadge;
+      ImageView ivAnnualBadge = ViewBindings.findChildViewById(rootView, id);
+      if (ivAnnualBadge == null) {
         break missingId;
       }
 
@@ -128,9 +168,39 @@ public final class ActivitySubscriptionBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvAnnualDiscount;
+      TextView tvAnnualDiscount = ViewBindings.findChildViewById(rootView, id);
+      if (tvAnnualDiscount == null) {
+        break missingId;
+      }
+
       id = R.id.tvFeaturesTitle;
       TextView tvFeaturesTitle = ViewBindings.findChildViewById(rootView, id);
       if (tvFeaturesTitle == null) {
+        break missingId;
+      }
+
+      id = R.id.tvMonthlyPrice;
+      TextView tvMonthlyPrice = ViewBindings.findChildViewById(rootView, id);
+      if (tvMonthlyPrice == null) {
+        break missingId;
+      }
+
+      id = R.id.tvMonthlyTitle;
+      TextView tvMonthlyTitle = ViewBindings.findChildViewById(rootView, id);
+      if (tvMonthlyTitle == null) {
+        break missingId;
+      }
+
+      id = R.id.tvNewPrice;
+      TextView tvNewPrice = ViewBindings.findChildViewById(rootView, id);
+      if (tvNewPrice == null) {
+        break missingId;
+      }
+
+      id = R.id.tvOldPrice;
+      TextView tvOldPrice = ViewBindings.findChildViewById(rootView, id);
+      if (tvOldPrice == null) {
         break missingId;
       }
 
@@ -146,8 +216,16 @@ public final class ActivitySubscriptionBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvTrialLater;
+      TextView tvTrialLater = ViewBindings.findChildViewById(rootView, id);
+      if (tvTrialLater == null) {
+        break missingId;
+      }
+
       return new ActivitySubscriptionBinding((NestedScrollView) rootView, btnSubscribe, cardAnnual,
-          cardFeatures, cardMonthly, rbAnnual, rbMonthly, tvFeaturesTitle, tvSubtitle, tvTitle);
+          cardFeatures, cardMonthly, ivAnnualBadge, rbAnnual, rbMonthly, tvAnnualDiscount,
+          tvFeaturesTitle, tvMonthlyPrice, tvMonthlyTitle, tvNewPrice, tvOldPrice, tvSubtitle,
+          tvTitle, tvTrialLater);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

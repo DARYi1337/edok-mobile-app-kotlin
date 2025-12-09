@@ -7,9 +7,10 @@ import android.text.TextWatcher
 import android.view.View
 import android.widget.EditText
 import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.snackbar.Snackbar
 import com.nutritionhelper.R
 import com.nutritionhelper.databinding.ActivityConfirmationCodeBinding
-import com.nutritionhelper.ui.main.MainActivity
+import com.nutritionhelper.ui.subscription.SubscriptionActivity
 
 class ConfirmationCodeActivity : AppCompatActivity() {
     private lateinit var binding: ActivityConfirmationCodeBinding
@@ -29,14 +30,27 @@ class ConfirmationCodeActivity : AppCompatActivity() {
 
         // Get email from intent or use default
         val email = intent.getStringExtra("email") ?: "example@email.com"
+        val fromRegistration = intent.getBooleanExtra("from_registration", false)
         binding.tvSubtitle.text = getString(R.string.code_sent_to, email)
 
         setupCodeInputs()
+        setupFocusListeners()
+        
+        // Set focus on first input field
+        binding.etCode1.requestFocus()
         
         binding.btnContinue.setOnClickListener {
-            val intent = Intent(this, com.nutritionhelper.ui.main.MainActivity::class.java)
-            startActivity(intent)
-            finish()
+            val enteredCode = getEnteredCode()
+            if (enteredCode == "7523") {
+                val intent = Intent(this, SubscriptionActivity::class.java).apply {
+                    putExtra("from_registration", fromRegistration)
+                    putExtra("email", email)
+                }
+                startActivity(intent)
+                finish()
+            } else {
+                showErrorSnackbar()
+            }
         }
 
         binding.tvSendAgain.setOnClickListener {
@@ -56,6 +70,30 @@ class ConfirmationCodeActivity : AppCompatActivity() {
                 }
             })
         }
+    }
+
+    private fun setupFocusListeners() {
+        codeInputs.forEach { editText ->
+            editText.setOnFocusChangeListener { view, hasFocus ->
+                if (hasFocus) {
+                    view.setBackgroundResource(R.drawable.code_input_background_active)
+                } else {
+                    view.setBackgroundResource(R.drawable.code_input_background)
+                }
+            }
+        }
+    }
+
+    private fun getEnteredCode(): String {
+        return codeInputs.joinToString("") { it.text.toString() }
+    }
+
+    private fun showErrorSnackbar() {
+        Snackbar.make(
+            binding.root,
+            getString(R.string.invalid_code),
+            Snackbar.LENGTH_LONG
+        ).show()
     }
 
 }

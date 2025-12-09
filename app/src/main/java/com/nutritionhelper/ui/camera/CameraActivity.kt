@@ -2,12 +2,14 @@ package com.nutritionhelper.ui.camera
 
 import android.Manifest
 import android.content.pm.PackageManager
+import android.graphics.Typeface
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.camera.core.*
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import com.nutritionhelper.R
@@ -19,6 +21,14 @@ class CameraActivity : AppCompatActivity() {
     private lateinit var binding: ActivityCameraBinding
     private var imageCapture: ImageCapture? = null
     private lateinit var cameraExecutor: ExecutorService
+    private val pickImageLauncher = registerForActivityResult(
+        ActivityResultContracts.GetContent()
+    ) { uri ->
+        if (uri != null) {
+            binding.ivPickedImage.setImageURI(uri)
+            binding.ivPickedImage.visibility = android.view.View.VISIBLE
+        }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -27,15 +37,8 @@ class CameraActivity : AppCompatActivity() {
 
         cameraExecutor = Executors.newSingleThreadExecutor()
 
-        if (allPermissionsGranted()) {
-            startCamera()
-        } else {
-            ActivityCompat.requestPermissions(
-                this,
-                REQUIRED_PERMISSIONS,
-                REQUEST_CODE_PERMISSIONS
-            )
-        }
+        // Show placeholder instead of live camera preview
+        showPlaceholder()
 
         binding.btnScan.setOnClickListener {
             takePhoto()
@@ -45,13 +48,15 @@ class CameraActivity : AppCompatActivity() {
             // TODO: Implement camera rotation
             finish()
         }
+
+        binding.btnUpload.setOnClickListener {
+            pickImageLauncher.launch("image/*")
+        }
     }
 
     private fun takePhoto() {
-        val imageCapture = imageCapture ?: return
-
-        // TODO: Implement image capture and food analysis
-        Toast.makeText(this, "Photo captured! Food analysis coming soon...", Toast.LENGTH_SHORT).show()
+        // Placeholder action while using static image instead of live camera
+        Toast.makeText(this, getString(R.string.scan_done_message), Toast.LENGTH_SHORT).show()
     }
 
     private fun startCamera() {
@@ -114,6 +119,12 @@ class CameraActivity : AppCompatActivity() {
     companion object {
         private const val REQUEST_CODE_PERMISSIONS = 10
         private val REQUIRED_PERMISSIONS = arrayOf(Manifest.permission.CAMERA)
+    }
+
+    private fun showPlaceholder() {
+        binding.viewFinder.visibility = android.view.View.GONE
+        binding.ivPickedImage.setImageResource(R.drawable.logo_full)
+        binding.ivPickedImage.visibility = android.view.View.VISIBLE
     }
 }
 

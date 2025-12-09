@@ -28,6 +28,9 @@ public final class ActivityLoginBinding implements ViewBinding {
   public final Button btnLogin;
 
   @NonNull
+  public final View dividerLine;
+
+  @NonNull
   public final TextInputEditText etEmail;
 
   @NonNull
@@ -37,7 +40,19 @@ public final class ActivityLoginBinding implements ViewBinding {
   public final ImageView ivLogo;
 
   @NonNull
+  public final ImageView ivSocialLogin1;
+
+  @NonNull
+  public final ImageView ivSocialLogin2;
+
+  @NonNull
+  public final ImageView ivSocialLogin3;
+
+  @NonNull
   public final LinearLayout llRegistration;
+
+  @NonNull
+  public final LinearLayout llSocialLogin;
 
   @NonNull
   public final TextInputLayout tilEmail;
@@ -51,21 +66,33 @@ public final class ActivityLoginBinding implements ViewBinding {
   @NonNull
   public final TextView tvRegister;
 
+  @NonNull
+  public final TextView tvSocialLogin;
+
   private ActivityLoginBinding(@NonNull ConstraintLayout rootView, @NonNull Button btnLogin,
-      @NonNull TextInputEditText etEmail, @NonNull TextInputEditText etPassword,
-      @NonNull ImageView ivLogo, @NonNull LinearLayout llRegistration,
-      @NonNull TextInputLayout tilEmail, @NonNull TextInputLayout tilPassword,
-      @NonNull TextView tvForgotPassword, @NonNull TextView tvRegister) {
+      @NonNull View dividerLine, @NonNull TextInputEditText etEmail,
+      @NonNull TextInputEditText etPassword, @NonNull ImageView ivLogo,
+      @NonNull ImageView ivSocialLogin1, @NonNull ImageView ivSocialLogin2,
+      @NonNull ImageView ivSocialLogin3, @NonNull LinearLayout llRegistration,
+      @NonNull LinearLayout llSocialLogin, @NonNull TextInputLayout tilEmail,
+      @NonNull TextInputLayout tilPassword, @NonNull TextView tvForgotPassword,
+      @NonNull TextView tvRegister, @NonNull TextView tvSocialLogin) {
     this.rootView = rootView;
     this.btnLogin = btnLogin;
+    this.dividerLine = dividerLine;
     this.etEmail = etEmail;
     this.etPassword = etPassword;
     this.ivLogo = ivLogo;
+    this.ivSocialLogin1 = ivSocialLogin1;
+    this.ivSocialLogin2 = ivSocialLogin2;
+    this.ivSocialLogin3 = ivSocialLogin3;
     this.llRegistration = llRegistration;
+    this.llSocialLogin = llSocialLogin;
     this.tilEmail = tilEmail;
     this.tilPassword = tilPassword;
     this.tvForgotPassword = tvForgotPassword;
     this.tvRegister = tvRegister;
+    this.tvSocialLogin = tvSocialLogin;
   }
 
   @Override
@@ -101,6 +128,12 @@ public final class ActivityLoginBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.dividerLine;
+      View dividerLine = ViewBindings.findChildViewById(rootView, id);
+      if (dividerLine == null) {
+        break missingId;
+      }
+
       id = R.id.etEmail;
       TextInputEditText etEmail = ViewBindings.findChildViewById(rootView, id);
       if (etEmail == null) {
@@ -119,9 +152,33 @@ public final class ActivityLoginBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.ivSocialLogin1;
+      ImageView ivSocialLogin1 = ViewBindings.findChildViewById(rootView, id);
+      if (ivSocialLogin1 == null) {
+        break missingId;
+      }
+
+      id = R.id.ivSocialLogin2;
+      ImageView ivSocialLogin2 = ViewBindings.findChildViewById(rootView, id);
+      if (ivSocialLogin2 == null) {
+        break missingId;
+      }
+
+      id = R.id.ivSocialLogin3;
+      ImageView ivSocialLogin3 = ViewBindings.findChildViewById(rootView, id);
+      if (ivSocialLogin3 == null) {
+        break missingId;
+      }
+
       id = R.id.llRegistration;
       LinearLayout llRegistration = ViewBindings.findChildViewById(rootView, id);
       if (llRegistration == null) {
+        break missingId;
+      }
+
+      id = R.id.llSocialLogin;
+      LinearLayout llSocialLogin = ViewBindings.findChildViewById(rootView, id);
+      if (llSocialLogin == null) {
         break missingId;
       }
 
@@ -149,8 +206,15 @@ public final class ActivityLoginBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityLoginBinding((ConstraintLayout) rootView, btnLogin, etEmail, etPassword,
-          ivLogo, llRegistration, tilEmail, tilPassword, tvForgotPassword, tvRegister);
+      id = R.id.tvSocialLogin;
+      TextView tvSocialLogin = ViewBindings.findChildViewById(rootView, id);
+      if (tvSocialLogin == null) {
+        break missingId;
+      }
+
+      return new ActivityLoginBinding((ConstraintLayout) rootView, btnLogin, dividerLine, etEmail,
+          etPassword, ivLogo, ivSocialLogin1, ivSocialLogin2, ivSocialLogin3, llRegistration,
+          llSocialLogin, tilEmail, tilPassword, tvForgotPassword, tvRegister, tvSocialLogin);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -11,6 +11,8 @@
         android:id="@+id/fragment_container"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:layout_marginBottom="100dp"
+        android:fitsSystemWindows="true"
         app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
     <!-- Bottom Navigation Bar -->
@@ -43,7 +45,7 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/ic_home"
-                    app:tint="@color/light_grey" />
+                    android:scaleType="fitCenter" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -54,8 +56,8 @@
                     android:textSize="12sp" />
             </LinearLayout>
 
-            <!-- FAB Camera Button -->
-            <com.google.android.material.floatingactionbutton.FloatingActionButton
+            <!-- Plus Button -->
+            <ImageView
                 android:id="@+id/fabCamera"
                 android:layout_width="64dp"
                 android:layout_height="64dp"
@@ -63,8 +65,7 @@
                 android:layout_marginEnd="32dp"
                 android:contentDescription="@string/scan"
                 android:src="@drawable/ic_plus"
-                app:backgroundTint="@color/light_green"
-                app:tint="@color/dark_grey" />
+                android:scaleType="fitCenter" />
 
             <!-- AI Assistant Button -->
             <LinearLayout
@@ -79,7 +80,7 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/ic_ai_assistant"
-                    app:tint="@color/light_grey" />
+                    android:scaleType="fitCenter" />
 
                 <TextView
                     android:layout_width="wrap_content"

@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -12,7 +13,6 @@ import androidx.cardview.widget.CardView;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
-import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.nutritionhelper.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -26,7 +26,7 @@ public final class ActivityMainBinding implements ViewBinding {
   public final CardView cardBottomNav;
 
   @NonNull
-  public final FloatingActionButton fabCamera;
+  public final ImageView fabCamera;
 
   @NonNull
   public final FrameLayout fragmentContainer;
@@ -38,7 +38,7 @@ public final class ActivityMainBinding implements ViewBinding {
   public final LinearLayout llHome;
 
   private ActivityMainBinding(@NonNull CoordinatorLayout rootView, @NonNull CardView cardBottomNav,
-      @NonNull FloatingActionButton fabCamera, @NonNull FrameLayout fragmentContainer,
+      @NonNull ImageView fabCamera, @NonNull FrameLayout fragmentContainer,
       @NonNull LinearLayout llAIAssistant, @NonNull LinearLayout llHome) {
     this.rootView = rootView;
     this.cardBottomNav = cardBottomNav;
@@ -82,7 +82,7 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       id = R.id.fabCamera;
-      FloatingActionButton fabCamera = ViewBindings.findChildViewById(rootView, id);
+      ImageView fabCamera = ViewBindings.findChildViewById(rootView, id);
       if (fabCamera == null) {
         break missingId;
       }

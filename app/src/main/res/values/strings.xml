@@ -9,12 +9,20 @@
     <string name="forgot_password">Забыли пароль?</string>
     <string name="no_account">Нет аккаунта?</string>
     <string name="register">Зарегистрируйтесь</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="registration">Регистрация</string>
+    <string name="create_account_to_start">Создайте аккаунт, чтобы начать.</string>
+    <string name="name">Имя</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="terms_agreement">Я согласен с Условиями пользования и Политикой конфиденциальности.</string>
+    <string name="registration_success_message">Регистрация успешна! Пожалуйста, проверьте вашу почту для подтверждения.</string>
     
     <!-- Confirmation Code -->
     <string name="enter_confirmation_code">Введите код подтверждения</string>
     <string name="code_sent_to">4-значный код отправлен на адрес %1$s</string>
     <string name="send_again">Отправить повторно</string>
     <string name="continue_text">Продолжить</string>
+    <string name="invalid_code">Код неверный. Попробуйте снова или убедитесь в правильности введенных данных.</string>
     
     <!-- Navigation -->
     <string name="nav_home">Главная</string>
@@ -60,6 +68,9 @@
     <string name="feature_analytics">Расширенная аналитика питания</string>
     <string name="feature_support">Приоритетная поддержка</string>
     <string name="subscribe">Оформить</string>
+    <string name="subscription_success_message">Подписка оформлена! Проверьте вашу почту для подтверждения.</string>
+    <string name="subscription_trial_later">Начать пробный 7-дневный период и оформить подписку позже</string>
+    <string name="scan_done_message">Фото сохранено! Анализ блюда будет готов позднее.</string>
     
     <!-- Additional Navigation (for old menu) -->
     <string name="nav_tracker">Трекер</string>

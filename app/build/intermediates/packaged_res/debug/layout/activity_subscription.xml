@@ -3,8 +3,8 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
-    android:fillViewport="true">
+    android:fillViewport="true"
+    android:background="@color/white">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -16,12 +16,11 @@
             android:id="@+id/tvTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="48dp"
+            android:layout_marginTop="32dp"
             android:text="@string/choose_plan"
             android:textColor="@color/dark_grey"
             android:textSize="28sp"
             android:textStyle="bold"
-            app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
@@ -33,20 +32,22 @@
             android:layout_marginTop="8dp"
             android:text="@string/trial_subtitle"
             android:textColor="@color/medium_grey"
-            android:textSize="16sp"
-            app:layout_constraintEnd_toEndOf="parent"
+            android:textSize="14sp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
 
         <!-- Annual Plan Card (Selected) -->
-        <androidx.cardview.widget.CardView
+        <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardAnnual"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            app:cardBackgroundColor="@color/light_grey"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="4dp"
+            android:layout_marginTop="48dp"
+            app:cardBackgroundColor="@color/subscription_card_primary"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="6dp"
+            app:cardUseCompatPadding="false"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/subscription_card_border"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/tvSubtitle">
@@ -67,7 +68,7 @@
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="16dp"
+                    android:layout_marginStart="8dp"
                     android:layout_weight="1"
                     android:orientation="vertical">
 
@@ -80,12 +81,13 @@
                         android:textStyle="bold" />
 
                     <TextView
+                        android:id="@+id/tvAnnualDiscount"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="@string/discount"
-                        android:textColor="@color/light_green"
-                        android:textSize="14sp" />
+                        android:textColor="@color/medium_grey"
+                        android:textSize="13sp" />
                 </LinearLayout>
 
                 <LinearLayout
@@ -95,39 +97,56 @@
                     android:orientation="vertical">
 
                     <TextView
+                        android:id="@+id/tvOldPrice"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="2280₽"
-                        android:textColor="@color/light_grey"
+                        android:textColor="@color/medium_grey"
                         android:textSize="14sp" />
 
                     <TextView
+                        android:id="@+id/tvNewPrice"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="1824₽"
                         android:textColor="@color/dark_grey"
-                        android:textSize="24sp"
+                        android:textSize="22sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/every_year"
-                        android:textColor="@color/light_grey"
+                        android:textColor="@color/medium_grey"
                         android:textSize="12sp" />
                 </LinearLayout>
             </LinearLayout>
-        </androidx.cardview.widget.CardView>
+        </com.google.android.material.card.MaterialCardView>
+
+        <ImageView
+            android:id="@+id/ivAnnualBadge"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_star_badge"
+            android:rotation="45"
+            android:elevation="12dp"
+            app:layout_constraintEnd_toEndOf="@id/cardAnnual"
+            app:layout_constraintTop_toTopOf="@id/cardAnnual"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="-12dp" />
 
         <!-- Monthly Plan Card -->
-        <androidx.cardview.widget.CardView
+        <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardMonthly"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="8dp"
             app:cardBackgroundColor="@color/white"
             app:cardCornerRadius="16dp"
             app:cardElevation="2dp"
+            app:cardUseCompatPadding="false"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/subscription_card_border"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/cardAnnual">
@@ -142,12 +161,13 @@
                     android:id="@+id/rbMonthly"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:buttonTint="@color/light_grey" />
+                    android:buttonTint="@color/medium_grey" />
 
                 <TextView
+                    android:id="@+id/tvMonthlyTitle"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="16dp"
+                    android:layout_marginStart="8dp"
                     android:layout_weight="1"
                     android:text="@string/monthly"
                     android:textColor="@color/dark_grey"
@@ -161,32 +181,33 @@
                     android:orientation="vertical">
 
                     <TextView
+                        android:id="@+id/tvMonthlyPrice"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="190₽"
                         android:textColor="@color/dark_grey"
-                        android:textSize="24sp"
+                        android:textSize="20sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/every_month"
-                        android:textColor="@color/light_grey"
+                        android:textColor="@color/medium_grey"
                         android:textSize="12sp" />
                 </LinearLayout>
             </LinearLayout>
-        </androidx.cardview.widget.CardView>
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- Features Section -->
         <TextView
             android:id="@+id/tvFeaturesTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
+            android:layout_marginTop="48dp"
             android:text="@string/you_will_get"
             android:textColor="@color/dark_grey"
-            android:textSize="20sp"
+            android:textSize="18sp"
             android:textStyle="bold"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/cardMonthly" />
@@ -195,9 +216,9 @@
             android:id="@+id/cardFeatures"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            app:cardBackgroundColor="@color/light_grey"
-            app:cardCornerRadius="12dp"
+            android:layout_marginTop="12dp"
+            app:cardBackgroundColor="@color/subscription_feature_bg"
+            app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -216,10 +237,10 @@
                     android:orientation="horizontal"
                     android:layout_marginBottom="12dp">
 
-                    <View
+                    <ImageView
                         android:layout_width="16dp"
                         android:layout_height="16dp"
-                        android:background="@drawable/logo_oval" />
+                        android:src="@drawable/ic_star_badge" />
 
                     <TextView
                         android:layout_width="0dp"
@@ -238,10 +259,10 @@
                     android:orientation="horizontal"
                     android:layout_marginBottom="12dp">
 
-                    <View
+                    <ImageView
                         android:layout_width="16dp"
                         android:layout_height="16dp"
-                        android:background="@drawable/logo_oval" />
+                        android:src="@drawable/ic_star_badge" />
 
                     <TextView
                         android:layout_width="0dp"
@@ -259,10 +280,10 @@
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
 
-                    <View
+                    <ImageView
                         android:layout_width="16dp"
                         android:layout_height="16dp"
-                        android:background="@drawable/logo_oval" />
+                        android:src="@drawable/ic_star_badge" />
 
                     <TextView
                         android:layout_width="0dp"
@@ -281,16 +302,33 @@
             android:id="@+id/btnSubscribe"
             android:layout_width="0dp"
             android:layout_height="56dp"
-            android:layout_marginTop="32dp"
-            android:background="@color/light_green"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/rounded_button_background"
             android:text="@string/subscribe"
             android:textColor="@color/dark_grey"
-            android:textSize="18sp"
+            android:textSize="16sp"
             android:textStyle="bold"
-            app:cornerRadius="12dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/cardFeatures" />
+            app:layout_constraintTop_toBottomOf="@+id/cardFeatures"
+            app:layout_constraintBottom_toTopOf="@+id/tvTrialLater" />
+
+        <TextView
+            android:id="@+id/tvTrialLater"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="@string/subscription_trial_later"
+            android:textColor="@color/medium_grey"
+            android:textSize="14sp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnSubscribe"
+            app:layout_constraintBottom_toBottomOf="parent" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

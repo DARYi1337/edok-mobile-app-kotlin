@@ -75,3 +75,11 @@ Once sync succeeds:
 4. Check Android Studio logs: **Help → Show Log in Explorer**
 
 
+
+
+
+
+
+
+
+

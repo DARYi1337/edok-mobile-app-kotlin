@@ -4,7 +4,7 @@
         <shape
             android:shape="ring"
             android:useLevel="false">
-            <solid android:color="@color/black" />
+            <solid android:color="@color/light_grey" />
         </shape>
     </item>
     <item>

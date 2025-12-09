@@ -6,6 +6,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.ImageButton;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -29,6 +30,12 @@ public final class ActivityCameraBinding implements ViewBinding {
   public final Button btnScan;
 
   @NonNull
+  public final ImageButton btnUpload;
+
+  @NonNull
+  public final ImageView ivPickedImage;
+
+  @NonNull
   public final LinearLayout llBottomBar;
 
   @NonNull
@@ -38,11 +45,14 @@ public final class ActivityCameraBinding implements ViewBinding {
   public final PreviewView viewFinder;
 
   private ActivityCameraBinding(@NonNull ConstraintLayout rootView, @NonNull ImageButton btnRotate,
-      @NonNull Button btnScan, @NonNull LinearLayout llBottomBar, @NonNull View viewDashedFrame,
+      @NonNull Button btnScan, @NonNull ImageButton btnUpload, @NonNull ImageView ivPickedImage,
+      @NonNull LinearLayout llBottomBar, @NonNull View viewDashedFrame,
       @NonNull PreviewView viewFinder) {
     this.rootView = rootView;
     this.btnRotate = btnRotate;
     this.btnScan = btnScan;
+    this.btnUpload = btnUpload;
+    this.ivPickedImage = ivPickedImage;
     this.llBottomBar = llBottomBar;
     this.viewDashedFrame = viewDashedFrame;
     this.viewFinder = viewFinder;
@@ -87,6 +97,18 @@ public final class ActivityCameraBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.btnUpload;
+      ImageButton btnUpload = ViewBindings.findChildViewById(rootView, id);
+      if (btnUpload == null) {
+        break missingId;
+      }
+
+      id = R.id.ivPickedImage;
+      ImageView ivPickedImage = ViewBindings.findChildViewById(rootView, id);
+      if (ivPickedImage == null) {
+        break missingId;
+      }
+
       id = R.id.llBottomBar;
       LinearLayout llBottomBar = ViewBindings.findChildViewById(rootView, id);
       if (llBottomBar == null) {
@@ -105,8 +127,8 @@ public final class ActivityCameraBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityCameraBinding((ConstraintLayout) rootView, btnRotate, btnScan, llBottomBar,
-          viewDashedFrame, viewFinder);
+      return new ActivityCameraBinding((ConstraintLayout) rootView, btnRotate, btnScan, btnUpload,
+          ivPickedImage, llBottomBar, viewDashedFrame, viewFinder);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

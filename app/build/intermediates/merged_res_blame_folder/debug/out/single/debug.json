@@ -1,214 +1,374 @@
 [
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_full_rounded.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_full_rounded.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_circular_progress_carbs.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\circular_progress_carbs.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_ic_launcher_round_drawable.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/ic_launcher_round_drawable.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_background.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_background.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_header.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_header.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_divider_line.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\divider_line.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_activity_camera.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_camera.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_ic_home.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/ic_home.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_avatar_placeholder.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/avatar_placeholder.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_circular_progress_calories.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\circular_progress_calories.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_avatar.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/avatar.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_circular_progress_calories.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/circular_progress_calories.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_cheese.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_cheese.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-xxhdpi/ic_launcher_round.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_chicken_breast.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_chicken_breast.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_input_background.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/input_background.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_circular_progress_fats.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\circular_progress_fats.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_fragment_aggregator.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_aggregator.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_background.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_background.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_avatar_placeholder.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\avatar_placeholder.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-mdpi_ic_launcher_round.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-mdpi/ic_launcher_round.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_oval_dark.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_oval_dark.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_fragment_tracker.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/fragment_tracker.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_omelet.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_omelet.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-hdpi_ic_launcher.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-hdpi/ic_launcher.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_social_login_placeholder_3.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\social_login_placeholder_3.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_activity_confirmation_code.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_confirmation_code.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_login.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_dashed_frame.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/dashed_frame.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_oval_tilted.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_oval_tilted.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_card_border_small.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/card_border_small.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_buckwheat.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_buckwheat.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_oval.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_oval.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_vegetables.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_vegetables.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_activity_main.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_main.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_full_rounded.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_full_rounded.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_code_input_background_active.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/code_input_background_active.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_star_badge.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_star_badge.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-xxxhdpi_ic_launcher.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-xxxhdpi/ic_launcher.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_food_pizza_with_shadow.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_food_pizza_with_shadow.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-xhdpi_ic_launcher_round.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-xhdpi/ic_launcher_round.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_avatar.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\avatar.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_circular_progress_protein.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/circular_progress_protein.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_steak.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_steak.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_activity_ai_assistant.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_ai_assistant.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\menu_bottom_navigation.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\menu\\bottom_navigation.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_borscht.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_borscht.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_oval_green.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_oval_green.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_carbs_with_shadow.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_carbs_with_shadow.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_circular_progress_fats.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/circular_progress_fats.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-hdpi\\ic_launcher_round.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_circular_progress_carbs.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/circular_progress_carbs.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_rounded_button_background.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\rounded_button_background.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/ic_launcher_foreground.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable-nodpi_camera_preview_placeholder.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable-nodpi\\camera_preview_placeholder.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_ic_ai_assistant.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/ic_ai_assistant.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_potato.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_potato.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_fragment_calculator.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/fragment_calculator.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_salmon.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_salmon.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-hdpi_ic_launcher_round.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-hdpi/ic_launcher_round.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-xxxhdpi\\ic_launcher.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_selected_date_background.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/selected_date_background.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_subscription.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_subscription.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-xxxhdpi/ic_launcher_round.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_rice.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_rice.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-mdpi_ic_launcher.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-mdpi/ic_launcher.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_card_border.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\card_border.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/menu_bottom_navigation.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/menu/bottom_navigation.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_header.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_header.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_fragment_settings.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/fragment_settings.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable-nodpi_camera_preview_placeholder.webp.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable-nodpi\\camera_preview_placeholder.webp"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_splash.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_splash.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_yogurt.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_yogurt.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_code_input_background.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/code_input_background.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_ic_launcher_drawable.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/ic_launcher_drawable.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_register.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_activity_login.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_login.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-xxhdpi\\ic_launcher.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-xxhdpi_ic_launcher.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-xxhdpi/ic_launcher.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_oval_green.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_oval_green.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/mipmap-xhdpi_ic_launcher.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/mipmap-xhdpi/ic_launcher.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_input_background.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\input_background.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_oval_dark.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_oval_dark.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_food_banana_with_shadow.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_food_banana_with_shadow.png"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_card_border.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/card_border.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_rounded_button_background_grey.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\rounded_button_background_grey.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_activity_subscription.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_subscription.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_code_input_background.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\code_input_background.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_fragment_aggregator.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/fragment_aggregator.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_card_border_small.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\card_border_small.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_oval_tilted.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_oval_tilted.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_confirmation_code.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_confirmation_code.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_splash_background.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/splash_background.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-hdpi\\ic_launcher.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_logo_full.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/logo_full.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_rounded_button_white.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\rounded_button_white.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/layout_activity_ai_chat.xml.flat",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_ai_chat.xml"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_camera.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_camera.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-merged_res-53:/drawable_ic_plus.png.flat",
-        "source": "com.nutritionhelper.app-main-55:/drawable/ic_plus.png"
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_full.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_full.png"
+    },
+    {
+        "merged": "com.nutritionhelper.app-merged_res-53:/drawable-nodpi_camera_preview_placeholder.png.flat",
+        "source": "com.nutritionhelper.app-main-55:/drawable-nodpi/camera_preview_placeholder.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_pizza.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_pizza.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_protein_with_shadow.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_protein_with_shadow.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_social_login_placeholder_1.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\social_login_placeholder_1.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_pasta.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_pasta.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_ai_chat.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_ai_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_bananas.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_bananas.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_launcher_drawable.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_launcher_drawable.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_salad.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_salad.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_toast.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_toast.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_oatmeal.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_oatmeal.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_apple.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_apple.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_cucumbers.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_cucumbers.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_fragment_tracker.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_tracker.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_ai_assistant.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_ai_assistant.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_food_borscht_with_shadow.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_food_borscht_with_shadow.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_dashed_frame.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\dashed_frame.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_circular_progress_protein.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\circular_progress_protein.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_plus.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_plus.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_fats_with_shadow.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_fats_with_shadow.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_launcher_round_drawable.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_launcher_round_drawable.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_splash_background.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\splash_background.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_activity_ai_assistant.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\activity_ai_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_code_input_background_active.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\code_input_background_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_ic_home.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\ic_home.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_selected_date_background.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\selected_date_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_social_login_placeholder_2.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\social_login_placeholder_2.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_sauce.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_sauce.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_oval.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_oval.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_logo_splash.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\logo_splash.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\color_text_input_box_stroke_color.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\color\\text_input_box_stroke_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\drawable_food_broccoli.png.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\drawable\\food_broccoli.png"
+    },
+    {
+        "merged": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-merged_res-53:\\layout_fragment_calculator.xml.flat",
+        "source": "C:\\Users\\lexa\\.gradle\\daemon\\8.2\\com.nutritionhelper.app-main-55:\\layout\\fragment_calculator.xml"
     }
 ]

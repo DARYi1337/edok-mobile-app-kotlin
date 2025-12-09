@@ -62,3 +62,11 @@ D:\Kotlin Edok\app\src\main\res\drawable\logo_splash.png
 - Если файла нет, будет использован placeholder (зеленый овал)
 - После добавления PNG файла, пересоберите проект: Build → Rebuild Project
 
+
+
+
+
+
+
+
+
