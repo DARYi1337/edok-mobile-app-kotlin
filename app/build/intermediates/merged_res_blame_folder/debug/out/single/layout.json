@@ -1,23 +1,19 @@
 [
     {
-        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_subscription.xml",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_subscription.xml"
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_profile.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/dialog_logout_confirmation.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/dialog_logout_confirmation.xml"
     },
     {
         "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_camera.xml",
         "source": "com.nutritionhelper.app-main-55:/layout/activity_camera.xml"
     },
     {
-        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_ai_assistant.xml",
-        "source": "com.nutritionhelper.app-main-55:/layout/activity_ai_assistant.xml"
-    },
-    {
         "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_confirmation_code.xml",
         "source": "com.nutritionhelper.app-main-55:/layout/activity_confirmation_code.xml"
-    },
-    {
-        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_aggregator.xml",
-        "source": "com.nutritionhelper.app-main-55:/layout/fragment_aggregator.xml"
     },
     {
         "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_calculator.xml",
@@ -36,8 +32,36 @@
         "source": "com.nutritionhelper.app-main-55:/layout/fragment_tracker.xml"
     },
     {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/item_message_ai.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/item_message_ai.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_subscription.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/activity_subscription.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/item_message_user.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/item_message_user.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_ai_assistant.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/activity_ai_assistant.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_aggregator.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_aggregator.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_notifications.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_notifications.xml"
+    },
+    {
         "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_login.xml",
         "source": "com.nutritionhelper.app-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/item_notification.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/item_notification.xml"
     },
     {
         "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/activity_ai_chat.xml",
