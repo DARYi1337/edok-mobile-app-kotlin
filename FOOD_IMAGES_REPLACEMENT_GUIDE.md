@@ -126,3 +126,4 @@ Files are named: **`food_dayX_posY.xml`** where:
 6. Clean and rebuild the project
 7. Test by switching between dates in the app
 
+

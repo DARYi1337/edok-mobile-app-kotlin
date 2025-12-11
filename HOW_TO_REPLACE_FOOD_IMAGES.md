@@ -89,3 +89,4 @@ If you want to keep using XML drawables, you can edit the placeholder files to u
 - Each day shows 3 different food items
 - Food items animate smoothly when switching dates
 
+

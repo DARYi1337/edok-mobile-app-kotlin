@@ -70,3 +70,4 @@ D:\Kotlin Edok\app\src\main\res\drawable\logo_splash.png
 
 
 
+

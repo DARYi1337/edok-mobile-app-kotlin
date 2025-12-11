@@ -123,7 +123,7 @@ class CameraActivity : AppCompatActivity() {
 
     private fun showPlaceholder() {
         binding.viewFinder.visibility = android.view.View.GONE
-        binding.ivPickedImage.setImageResource(R.drawable.logo_full)
+        binding.ivPickedImage.setImageResource(R.drawable.camera_preview_placeholder)
         binding.ivPickedImage.visibility = android.view.View.VISIBLE
     }
 }
