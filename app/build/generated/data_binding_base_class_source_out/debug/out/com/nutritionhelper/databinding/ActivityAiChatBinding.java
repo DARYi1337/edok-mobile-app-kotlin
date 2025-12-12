@@ -6,11 +6,14 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.HorizontalScrollView;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.widget.Toolbar;
+import androidx.cardview.widget.CardView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
@@ -37,10 +40,37 @@ public final class ActivityAiChatBinding implements ViewBinding {
   public final Button btnSuggestion2;
 
   @NonNull
+  public final Button btnSuggestion3;
+
+  @NonNull
+  public final Button btnSuggestion4;
+
+  @NonNull
+  public final Button btnSuggestion5;
+
+  @NonNull
+  public final CardView cardOption1;
+
+  @NonNull
+  public final CardView cardOption2;
+
+  @NonNull
+  public final CardView cardOption3;
+
+  @NonNull
   public final EditText etMessage;
 
   @NonNull
+  public final HorizontalScrollView hsvSuggestions;
+
+  @NonNull
   public final LinearLayout llInputContainer;
+
+  @NonNull
+  public final LinearLayout llOptionsCards;
+
+  @NonNull
+  public final LinearLayout llSuggestions;
 
   @NonNull
   public final RecyclerView rvChatMessages;
@@ -48,20 +78,49 @@ public final class ActivityAiChatBinding implements ViewBinding {
   @NonNull
   public final Toolbar toolbar;
 
+  @NonNull
+  public final TextView tvOption1;
+
+  @NonNull
+  public final TextView tvOption2;
+
+  @NonNull
+  public final TextView tvOption3;
+
+  @NonNull
+  public final TextView tvOptionsTitle;
+
   private ActivityAiChatBinding(@NonNull ConstraintLayout rootView, @NonNull ImageButton btnAdd,
       @NonNull ImageButton btnMicrophone, @NonNull Button btnSuggestion1,
-      @NonNull Button btnSuggestion2, @NonNull EditText etMessage,
-      @NonNull LinearLayout llInputContainer, @NonNull RecyclerView rvChatMessages,
-      @NonNull Toolbar toolbar) {
+      @NonNull Button btnSuggestion2, @NonNull Button btnSuggestion3,
+      @NonNull Button btnSuggestion4, @NonNull Button btnSuggestion5, @NonNull CardView cardOption1,
+      @NonNull CardView cardOption2, @NonNull CardView cardOption3, @NonNull EditText etMessage,
+      @NonNull HorizontalScrollView hsvSuggestions, @NonNull LinearLayout llInputContainer,
+      @NonNull LinearLayout llOptionsCards, @NonNull LinearLayout llSuggestions,
+      @NonNull RecyclerView rvChatMessages, @NonNull Toolbar toolbar, @NonNull TextView tvOption1,
+      @NonNull TextView tvOption2, @NonNull TextView tvOption3, @NonNull TextView tvOptionsTitle) {
     this.rootView = rootView;
     this.btnAdd = btnAdd;
     this.btnMicrophone = btnMicrophone;
     this.btnSuggestion1 = btnSuggestion1;
     this.btnSuggestion2 = btnSuggestion2;
+    this.btnSuggestion3 = btnSuggestion3;
+    this.btnSuggestion4 = btnSuggestion4;
+    this.btnSuggestion5 = btnSuggestion5;
+    this.cardOption1 = cardOption1;
+    this.cardOption2 = cardOption2;
+    this.cardOption3 = cardOption3;
     this.etMessage = etMessage;
+    this.hsvSuggestions = hsvSuggestions;
     this.llInputContainer = llInputContainer;
+    this.llOptionsCards = llOptionsCards;
+    this.llSuggestions = llSuggestions;
     this.rvChatMessages = rvChatMessages;
     this.toolbar = toolbar;
+    this.tvOption1 = tvOption1;
+    this.tvOption2 = tvOption2;
+    this.tvOption3 = tvOption3;
+    this.tvOptionsTitle = tvOptionsTitle;
   }
 
   @Override
@@ -115,15 +174,69 @@ public final class ActivityAiChatBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.btnSuggestion3;
+      Button btnSuggestion3 = ViewBindings.findChildViewById(rootView, id);
+      if (btnSuggestion3 == null) {
+        break missingId;
+      }
+
+      id = R.id.btnSuggestion4;
+      Button btnSuggestion4 = ViewBindings.findChildViewById(rootView, id);
+      if (btnSuggestion4 == null) {
+        break missingId;
+      }
+
+      id = R.id.btnSuggestion5;
+      Button btnSuggestion5 = ViewBindings.findChildViewById(rootView, id);
+      if (btnSuggestion5 == null) {
+        break missingId;
+      }
+
+      id = R.id.cardOption1;
+      CardView cardOption1 = ViewBindings.findChildViewById(rootView, id);
+      if (cardOption1 == null) {
+        break missingId;
+      }
+
+      id = R.id.cardOption2;
+      CardView cardOption2 = ViewBindings.findChildViewById(rootView, id);
+      if (cardOption2 == null) {
+        break missingId;
+      }
+
+      id = R.id.cardOption3;
+      CardView cardOption3 = ViewBindings.findChildViewById(rootView, id);
+      if (cardOption3 == null) {
+        break missingId;
+      }
+
       id = R.id.etMessage;
       EditText etMessage = ViewBindings.findChildViewById(rootView, id);
       if (etMessage == null) {
         break missingId;
       }
 
+      id = R.id.hsvSuggestions;
+      HorizontalScrollView hsvSuggestions = ViewBindings.findChildViewById(rootView, id);
+      if (hsvSuggestions == null) {
+        break missingId;
+      }
+
       id = R.id.llInputContainer;
       LinearLayout llInputContainer = ViewBindings.findChildViewById(rootView, id);
       if (llInputContainer == null) {
+        break missingId;
+      }
+
+      id = R.id.llOptionsCards;
+      LinearLayout llOptionsCards = ViewBindings.findChildViewById(rootView, id);
+      if (llOptionsCards == null) {
+        break missingId;
+      }
+
+      id = R.id.llSuggestions;
+      LinearLayout llSuggestions = ViewBindings.findChildViewById(rootView, id);
+      if (llSuggestions == null) {
         break missingId;
       }
 
@@ -139,8 +252,35 @@ public final class ActivityAiChatBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvOption1;
+      TextView tvOption1 = ViewBindings.findChildViewById(rootView, id);
+      if (tvOption1 == null) {
+        break missingId;
+      }
+
+      id = R.id.tvOption2;
+      TextView tvOption2 = ViewBindings.findChildViewById(rootView, id);
+      if (tvOption2 == null) {
+        break missingId;
+      }
+
+      id = R.id.tvOption3;
+      TextView tvOption3 = ViewBindings.findChildViewById(rootView, id);
+      if (tvOption3 == null) {
+        break missingId;
+      }
+
+      id = R.id.tvOptionsTitle;
+      TextView tvOptionsTitle = ViewBindings.findChildViewById(rootView, id);
+      if (tvOptionsTitle == null) {
+        break missingId;
+      }
+
       return new ActivityAiChatBinding((ConstraintLayout) rootView, btnAdd, btnMicrophone,
-          btnSuggestion1, btnSuggestion2, etMessage, llInputContainer, rvChatMessages, toolbar);
+          btnSuggestion1, btnSuggestion2, btnSuggestion3, btnSuggestion4, btnSuggestion5,
+          cardOption1, cardOption2, cardOption3, etMessage, hsvSuggestions, llInputContainer,
+          llOptionsCards, llSuggestions, rvChatMessages, toolbar, tvOption1, tvOption2, tvOption3,
+          tvOptionsTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -11,9 +11,10 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.cardview.widget.CardView;
-import androidx.core.widget.NestedScrollView;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 import com.nutritionhelper.R;
@@ -23,7 +24,7 @@ import java.lang.String;
 
 public final class ActivityAiAssistantBinding implements ViewBinding {
   @NonNull
-  private final NestedScrollView rootView;
+  private final CoordinatorLayout rootView;
 
   @NonNull
   public final Button btnCalories;
@@ -47,10 +48,19 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
   public final CardView cardAppIcon;
 
   @NonNull
+  public final CardView cardBottomNav;
+
+  @NonNull
   public final TextInputEditText etInput;
 
   @NonNull
+  public final FloatingActionButton fabCamera;
+
+  @NonNull
   public final ImageView ivAvatar;
+
+  @NonNull
+  public final LinearLayout llAIAssistant;
 
   @NonNull
   public final LinearLayout llAutomationCards;
@@ -62,6 +72,9 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
   public final LinearLayout llHeader;
 
   @NonNull
+  public final LinearLayout llHome;
+
+  @NonNull
   public final LinearLayout llQuickActions;
 
   @NonNull
@@ -70,12 +83,14 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
   @NonNull
   public final TextView tvQuestion;
 
-  private ActivityAiAssistantBinding(@NonNull NestedScrollView rootView,
+  private ActivityAiAssistantBinding(@NonNull CoordinatorLayout rootView,
       @NonNull Button btnCalories, @NonNull Button btnDocuments, @NonNull Button btnGenerateDiet,
       @NonNull Button btnGenerateWorkout, @NonNull Button btnNewChat, @NonNull Button btnSport,
-      @NonNull CardView cardAppIcon, @NonNull TextInputEditText etInput,
-      @NonNull ImageView ivAvatar, @NonNull LinearLayout llAutomationCards,
-      @NonNull LinearLayout llAutomationHeader, @NonNull LinearLayout llHeader,
+      @NonNull CardView cardAppIcon, @NonNull CardView cardBottomNav,
+      @NonNull TextInputEditText etInput, @NonNull FloatingActionButton fabCamera,
+      @NonNull ImageView ivAvatar, @NonNull LinearLayout llAIAssistant,
+      @NonNull LinearLayout llAutomationCards, @NonNull LinearLayout llAutomationHeader,
+      @NonNull LinearLayout llHeader, @NonNull LinearLayout llHome,
       @NonNull LinearLayout llQuickActions, @NonNull TextInputLayout tilInput,
       @NonNull TextView tvQuestion) {
     this.rootView = rootView;
@@ -86,11 +101,15 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
     this.btnNewChat = btnNewChat;
     this.btnSport = btnSport;
     this.cardAppIcon = cardAppIcon;
+    this.cardBottomNav = cardBottomNav;
     this.etInput = etInput;
+    this.fabCamera = fabCamera;
     this.ivAvatar = ivAvatar;
+    this.llAIAssistant = llAIAssistant;
     this.llAutomationCards = llAutomationCards;
     this.llAutomationHeader = llAutomationHeader;
     this.llHeader = llHeader;
+    this.llHome = llHome;
     this.llQuickActions = llQuickActions;
     this.tilInput = tilInput;
     this.tvQuestion = tvQuestion;
@@ -98,7 +117,7 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public NestedScrollView getRoot() {
+  public CoordinatorLayout getRoot() {
     return rootView;
   }
 
@@ -165,15 +184,33 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.cardBottomNav;
+      CardView cardBottomNav = ViewBindings.findChildViewById(rootView, id);
+      if (cardBottomNav == null) {
+        break missingId;
+      }
+
       id = R.id.etInput;
       TextInputEditText etInput = ViewBindings.findChildViewById(rootView, id);
       if (etInput == null) {
         break missingId;
       }
 
+      id = R.id.fabCamera;
+      FloatingActionButton fabCamera = ViewBindings.findChildViewById(rootView, id);
+      if (fabCamera == null) {
+        break missingId;
+      }
+
       id = R.id.ivAvatar;
       ImageView ivAvatar = ViewBindings.findChildViewById(rootView, id);
       if (ivAvatar == null) {
+        break missingId;
+      }
+
+      id = R.id.llAIAssistant;
+      LinearLayout llAIAssistant = ViewBindings.findChildViewById(rootView, id);
+      if (llAIAssistant == null) {
         break missingId;
       }
 
@@ -195,6 +232,12 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.llHome;
+      LinearLayout llHome = ViewBindings.findChildViewById(rootView, id);
+      if (llHome == null) {
+        break missingId;
+      }
+
       id = R.id.llQuickActions;
       LinearLayout llQuickActions = ViewBindings.findChildViewById(rootView, id);
       if (llQuickActions == null) {
@@ -213,9 +256,10 @@ public final class ActivityAiAssistantBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityAiAssistantBinding((NestedScrollView) rootView, btnCalories, btnDocuments,
-          btnGenerateDiet, btnGenerateWorkout, btnNewChat, btnSport, cardAppIcon, etInput, ivAvatar,
-          llAutomationCards, llAutomationHeader, llHeader, llQuickActions, tilInput, tvQuestion);
+      return new ActivityAiAssistantBinding((CoordinatorLayout) rootView, btnCalories, btnDocuments,
+          btnGenerateDiet, btnGenerateWorkout, btnNewChat, btnSport, cardAppIcon, cardBottomNav,
+          etInput, fabCamera, ivAvatar, llAIAssistant, llAutomationCards, llAutomationHeader,
+          llHeader, llHome, llQuickActions, tilInput, tvQuestion);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

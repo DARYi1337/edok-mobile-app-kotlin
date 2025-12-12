@@ -71,5 +71,31 @@
     <string name="aggregator_title">Заказ еды</string>
     <string name="calculator_title">Калькулятор калорий</string>
     <string name="settings_title">Настройки</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="height">Рост</string>
+    <string name="weight">Вес</string>
+    <string name="birth_date">Дата рождения</string>
+    <string name="gender">Пол</string>
+    <string name="male">Мужской</string>
+    <string name="female">Женский</string>
+    <string name="your_goal">Ваша цель</string>
+    <string name="goal_surplus">Профицит</string>
+    <string name="goal_deficit">Дефицит</string>
+    <string name="goal_maintenance">Поддержание</string>
+    <string name="select_goal">Выберите цель</string>
+    <string name="select_date">Выберите дату</string>
+    <string name="confirm">Подтвердить</string>
+    
+    <!-- Logout -->
+    <string name="logout_title">Выход</string>
+    <string name="logout_question">Вы уверены, что хотите выйти?</string>
+    <string name="cancel">Отмена</string>
+    <string name="logout">Выйти</string>
+    
+    <!-- Notifications -->
+    <string name="notifications_title">Уведомления</string>
+    <string name="no_notifications">Нет уведомлений</string>
 </resources>
 

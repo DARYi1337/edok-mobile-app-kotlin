@@ -17,14 +17,32 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:text="@string/ai_assistant_title"
-            android:textColor="@color/dark_grey"
-            android:textSize="20sp"
-            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Back button placeholder for alignment -->
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/ai_assistant_title"
+                android:textColor="@color/dark_grey"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Placeholder for alignment -->
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp" />
+        </LinearLayout>
     </androidx.appcompat.widget.Toolbar>
 
     <!-- Chat Messages Container -->
@@ -50,39 +68,108 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent">
 
-        <!-- Suggestion Chips -->
+        <!-- Suggestion Chips - Horizontal Scrollable -->
         <HorizontalScrollView
+            android:id="@+id/hsvSuggestions"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="8dp"
-            android:scrollbars="none">
+            android:scrollbars="none"
+            android:fadeScrollbars="false"
+            android:fillViewport="false">
 
             <LinearLayout
+                android:id="@+id/llSuggestions"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal">
+                android:orientation="horizontal"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp">
 
                 <Button
                     android:id="@+id/btnSuggestion1"
                     style="@style/Widget.MaterialComponents.Button.OutlinedButton"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
+                    android:layout_height="36dp"
                     android:layout_marginEnd="8dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
                     android:text="Персональный рацион"
-                    android:textSize="12sp" />
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    app:strokeColor="@color/light_green"
+                    app:strokeWidth="2dp"
+                    app:cornerRadius="18dp" />
 
                 <Button
                     android:id="@+id/btnSuggestion2"
                     style="@style/Widget.MaterialComponents.Button.OutlinedButton"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Программа трени"
-                    android:textSize="12sp" />
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="Программа тренировок"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    app:strokeColor="@color/light_green"
+                    app:strokeWidth="2dp"
+                    app:cornerRadius="18dp" />
+
+                <Button
+                    android:id="@+id/btnSuggestion3"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="Подборка продуктов"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    app:strokeColor="@color/light_green"
+                    app:strokeWidth="2dp"
+                    app:cornerRadius="18dp" />
+
+                <Button
+                    android:id="@+id/btnSuggestion4"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="Расчет калорий"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    app:strokeColor="@color/light_green"
+                    app:strokeWidth="2dp"
+                    app:cornerRadius="18dp" />
+
+                <Button
+                    android:id="@+id/btnSuggestion5"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="Запрещенные продукты"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    app:strokeColor="@color/light_green"
+                    app:strokeWidth="2dp"
+                    app:cornerRadius="18dp" />
             </LinearLayout>
         </HorizontalScrollView>
 
         <!-- Options Section -->
         <TextView
+            android:id="@+id/tvOptionsTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="8dp"
@@ -92,15 +179,20 @@
             android:textStyle="bold" />
 
         <LinearLayout
+            android:id="@+id/llOptionsCards"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:layout_marginBottom="8dp">
 
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardOption1"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
                 app:cardCornerRadius="8dp"
                 app:cardElevation="2dp">
 
@@ -112,6 +204,7 @@
                     android:padding="12dp">
 
                     <TextView
+                        android:id="@+id/tvOption1"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
@@ -128,9 +221,13 @@
             </androidx.cardview.widget.CardView>
 
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardOption2"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
                 app:cardCornerRadius="8dp"
                 app:cardElevation="2dp">
 
@@ -142,6 +239,7 @@
                     android:padding="12dp">
 
                     <TextView
+                        android:id="@+id/tvOption2"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
@@ -158,8 +256,12 @@
             </androidx.cardview.widget.CardView>
 
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardOption3"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
                 app:cardCornerRadius="8dp"
                 app:cardElevation="2dp">
 
@@ -171,6 +273,7 @@
                     android:padding="12dp">
 
                     <TextView
+                        android:id="@+id/tvOption3"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"

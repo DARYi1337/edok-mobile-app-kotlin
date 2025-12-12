@@ -9,6 +9,9 @@ import com.nutritionhelper.databinding.ActivityMainBinding
 import com.nutritionhelper.ui.ai.AIAssistantActivity
 import com.nutritionhelper.ui.camera.CameraActivity
 import com.nutritionhelper.ui.tracker.TrackerFragment
+import com.nutritionhelper.ui.profile.NotificationsFragment
+import com.nutritionhelper.ui.profile.ProfileFragment
+import com.nutritionhelper.ui.profile.SettingsFragment
 
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
@@ -21,9 +24,16 @@ class MainActivity : AppCompatActivity() {
         setupBottomNavigation()
         setupCameraButton()
         
+        // Проверяем, нужно ли открыть профиль
+        val openProfile = intent.getBooleanExtra("open_profile", false)
+        
         // Load default fragment
         if (savedInstanceState == null) {
-            loadFragment(TrackerFragment())
+            if (openProfile) {
+                loadProfileFragment()
+            } else {
+                loadFragment(TrackerFragment())
+            }
         }
     }
 
@@ -54,6 +64,31 @@ class MainActivity : AppCompatActivity() {
     private fun loadFragment(fragment: Fragment) {
         supportFragmentManager.beginTransaction()
             .replace(R.id.fragment_container, fragment)
+            .commit()
+    }
+    
+    fun loadHomeFragment() {
+        loadFragment(TrackerFragment())
+    }
+    
+    fun loadNotificationsFragment() {
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.fragment_container, NotificationsFragment())
+            .addToBackStack(null)
+            .commit()
+    }
+    
+    fun loadSettingsFragment() {
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.fragment_container, SettingsFragment())
+            .addToBackStack(null)
+            .commit()
+    }
+    
+    fun loadProfileFragment() {
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.fragment_container, ProfileFragment())
+            .addToBackStack(null)
             .commit()
     }
 }

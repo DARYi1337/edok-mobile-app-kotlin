@@ -4,12 +4,14 @@ package com.nutritionhelper.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.TextView;
+import android.widget.ImageButton;
+import android.widget.LinearLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.button.MaterialButton;
 import com.nutritionhelper.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -20,11 +22,43 @@ public final class FragmentSettingsBinding implements ViewBinding {
   private final ConstraintLayout rootView;
 
   @NonNull
-  public final TextView tvTitle;
+  public final ImageButton btnBack;
 
-  private FragmentSettingsBinding(@NonNull ConstraintLayout rootView, @NonNull TextView tvTitle) {
+  @NonNull
+  public final MaterialButton btnLogout;
+
+  @NonNull
+  public final LinearLayout llAbout;
+
+  @NonNull
+  public final LinearLayout llHeader;
+
+  @NonNull
+  public final LinearLayout llLanguage;
+
+  @NonNull
+  public final LinearLayout llNotifications;
+
+  @NonNull
+  public final LinearLayout llPrivacy;
+
+  @NonNull
+  public final LinearLayout llSettingsContainer;
+
+  private FragmentSettingsBinding(@NonNull ConstraintLayout rootView, @NonNull ImageButton btnBack,
+      @NonNull MaterialButton btnLogout, @NonNull LinearLayout llAbout,
+      @NonNull LinearLayout llHeader, @NonNull LinearLayout llLanguage,
+      @NonNull LinearLayout llNotifications, @NonNull LinearLayout llPrivacy,
+      @NonNull LinearLayout llSettingsContainer) {
     this.rootView = rootView;
-    this.tvTitle = tvTitle;
+    this.btnBack = btnBack;
+    this.btnLogout = btnLogout;
+    this.llAbout = llAbout;
+    this.llHeader = llHeader;
+    this.llLanguage = llLanguage;
+    this.llNotifications = llNotifications;
+    this.llPrivacy = llPrivacy;
+    this.llSettingsContainer = llSettingsContainer;
   }
 
   @Override
@@ -54,13 +88,56 @@ public final class FragmentSettingsBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.tvTitle;
-      TextView tvTitle = ViewBindings.findChildViewById(rootView, id);
-      if (tvTitle == null) {
+      id = R.id.btnBack;
+      ImageButton btnBack = ViewBindings.findChildViewById(rootView, id);
+      if (btnBack == null) {
         break missingId;
       }
 
-      return new FragmentSettingsBinding((ConstraintLayout) rootView, tvTitle);
+      id = R.id.btnLogout;
+      MaterialButton btnLogout = ViewBindings.findChildViewById(rootView, id);
+      if (btnLogout == null) {
+        break missingId;
+      }
+
+      id = R.id.llAbout;
+      LinearLayout llAbout = ViewBindings.findChildViewById(rootView, id);
+      if (llAbout == null) {
+        break missingId;
+      }
+
+      id = R.id.llHeader;
+      LinearLayout llHeader = ViewBindings.findChildViewById(rootView, id);
+      if (llHeader == null) {
+        break missingId;
+      }
+
+      id = R.id.llLanguage;
+      LinearLayout llLanguage = ViewBindings.findChildViewById(rootView, id);
+      if (llLanguage == null) {
+        break missingId;
+      }
+
+      id = R.id.llNotifications;
+      LinearLayout llNotifications = ViewBindings.findChildViewById(rootView, id);
+      if (llNotifications == null) {
+        break missingId;
+      }
+
+      id = R.id.llPrivacy;
+      LinearLayout llPrivacy = ViewBindings.findChildViewById(rootView, id);
+      if (llPrivacy == null) {
+        break missingId;
+      }
+
+      id = R.id.llSettingsContainer;
+      LinearLayout llSettingsContainer = ViewBindings.findChildViewById(rootView, id);
+      if (llSettingsContainer == null) {
+        break missingId;
+      }
+
+      return new FragmentSettingsBinding((ConstraintLayout) rootView, btnBack, btnLogout, llAbout,
+          llHeader, llLanguage, llNotifications, llPrivacy, llSettingsContainer);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

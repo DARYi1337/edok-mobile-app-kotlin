@@ -22,7 +22,17 @@ class TrackerFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        // TODO: Implement tracker UI
+        
+        // Обработчик клика на аватар для открытия профиля
+        binding.ivAvatar.setOnClickListener {
+            openProfile()
+        }
+    }
+    
+    private fun openProfile() {
+        // Открываем профиль через MainActivity
+        val activity = activity as? com.nutritionhelper.ui.main.MainActivity
+        activity?.loadProfileFragment()
     }
 
     override fun onDestroyView() {

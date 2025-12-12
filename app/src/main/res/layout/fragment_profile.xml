@@ -18,31 +18,32 @@
             android:layout_height="wrap_content"
             android:clickable="true"
             android:focusable="true"
-            android:background="?attr/selectableItemBackground"
+            android:background="?attr/selectableItemBackgroundBorderless"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent">
 
             <ImageView
                 android:id="@+id/ivNotification"
-                android:layout_width="40dp"
-                android:layout_height="40dp"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
                 android:src="@android:drawable/ic_menu_recent_history"
-                app:tint="@color/dark_grey" />
+                app:tint="@color/medium_grey" />
 
             <TextView
                 android:id="@+id/tvNotificationBadge"
-                android:layout_width="24dp"
-                android:layout_height="24dp"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
                 android:layout_alignTop="@id/ivNotification"
                 android:layout_alignEnd="@id/ivNotification"
-                android:layout_marginTop="-6dp"
-                android:layout_marginEnd="-6dp"
+                android:layout_marginTop="-4dp"
+                android:layout_marginEnd="-4dp"
                 android:background="@drawable/notification_badge"
                 android:gravity="center"
                 android:text="1"
                 android:textColor="@color/white"
-                android:textSize="14sp"
-                android:textStyle="bold" />
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:visibility="visible" />
         </RelativeLayout>
 
         <!-- Center: Title -->
@@ -58,19 +59,16 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <!-- Right: Settings icon (в правом верхнем углу) -->
+        <!-- Right: Settings icon -->
         <ImageView
             android:id="@+id/ivSettings"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:padding="8dp"
-            android:layout_marginEnd="0dp"
-            android:layout_marginTop="0dp"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
             android:clickable="true"
             android:focusable="true"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:src="@android:drawable/ic_menu_preferences"
-            app:tint="@color/dark_grey"
+            app:tint="@color/medium_grey"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
@@ -129,22 +127,35 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/tvName" />
 
+        <!-- Form Label -->
+        <TextView
+            android:id="@+id/tvFormLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Form"
+            android:textColor="@color/medium_grey"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvUsername" />
+
         <!-- Height Input -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilHeight"
             style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
+            android:layout_marginTop="8dp"
             android:hint="@string/height"
             app:boxBackgroundMode="outline"
             app:boxBackgroundColor="@color/white"
-            app:boxStrokeColor="@color/light_grey"
+            app:boxStrokeColor="@color/dark_grey"
             app:boxStrokeWidth="1dp"
             app:boxCornerRadiusTopStart="8dp"
             app:boxCornerRadiusTopEnd="8dp"
             app:boxCornerRadiusBottomStart="8dp"
             app:boxCornerRadiusBottomEnd="8dp"
+            app:hintTextColor="@color/medium_grey"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/tvUsername">
@@ -171,12 +182,13 @@
             android:hint="@string/weight"
             app:boxBackgroundMode="outline"
             app:boxBackgroundColor="@color/white"
-            app:boxStrokeColor="@color/light_grey"
+            app:boxStrokeColor="@color/dark_grey"
             app:boxStrokeWidth="1dp"
             app:boxCornerRadiusTopStart="8dp"
             app:boxCornerRadiusTopEnd="8dp"
             app:boxCornerRadiusBottomStart="8dp"
             app:boxCornerRadiusBottomEnd="8dp"
+            app:hintTextColor="@color/medium_grey"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/tilHeight">
@@ -209,6 +221,7 @@
             app:boxCornerRadiusTopEnd="8dp"
             app:boxCornerRadiusBottomStart="8dp"
             app:boxCornerRadiusBottomEnd="8dp"
+            app:hintTextColor="@color/medium_grey"
             app:endIconMode="custom"
             app:endIconDrawable="@android:drawable/ic_menu_today"
             app:layout_constraintEnd_toEndOf="parent"
@@ -221,7 +234,7 @@
                 android:layout_height="wrap_content"
                 android:focusable="false"
                 android:clickable="true"
-                android:text="13.12.2014"
+                android:text="01.01.2000"
                 android:textColor="@color/dark_grey"
                 android:textSize="16sp" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -242,6 +255,7 @@
             app:boxCornerRadiusTopEnd="8dp"
             app:boxCornerRadiusBottomStart="8dp"
             app:boxCornerRadiusBottomEnd="8dp"
+            app:hintTextColor="@color/medium_grey"
             app:endIconMode="custom"
             app:endIconDrawable="@android:drawable/arrow_down_float"
             app:layout_constraintEnd_toEndOf="parent"
@@ -275,6 +289,7 @@
             app:boxCornerRadiusTopEnd="8dp"
             app:boxCornerRadiusBottomStart="8dp"
             app:boxCornerRadiusBottomEnd="8dp"
+            app:hintTextColor="@color/medium_grey"
             app:endIconMode="custom"
             app:endIconDrawable="@android:drawable/arrow_down_float"
             app:layout_constraintEnd_toEndOf="parent"

@@ -85,11 +85,90 @@ class ProfileFragment : Fragment() {
         
         setupHeightWeightValidation()
         
-        // Настройка выделения полей зеленым при редактировании
-        setupFieldFocusHandlers()
-        
-        // Фиксируем цвет границ для полей, которые не должны менять цвет (после установки обработчиков)
+        // Фиксируем цвет границ для всех полей (черная обводка всегда)
         fixNonEditableFieldColors()
+    }
+    
+    
+    // Фиксация цвета границ для всех полей (черная обводка всегда)
+    private fun fixNonEditableFieldColors() {
+        val context = context ?: return
+        val darkGreyColor = ContextCompat.getColor(context, R.color.dark_grey)
+        val whiteColor = ContextCompat.getColor(context, R.color.white)
+        
+        // Убеждаемся, что фон всегда белый для всех полей
+        binding.tilHeight.boxBackgroundColor = whiteColor
+        binding.tilWeight.boxBackgroundColor = whiteColor
+        binding.tilBirthDate.boxBackgroundColor = whiteColor
+        binding.tilGender.boxBackgroundColor = whiteColor
+        binding.tilGoal.boxBackgroundColor = whiteColor
+        
+        // Устанавливаем черную обводку для всех полей
+        binding.tilHeight.boxStrokeColor = darkGreyColor
+        binding.tilHeight.boxStrokeWidth = 1
+        binding.tilWeight.boxStrokeColor = darkGreyColor
+        binding.tilWeight.boxStrokeWidth = 1
+        binding.tilBirthDate.boxStrokeColor = darkGreyColor
+        binding.tilBirthDate.boxStrokeWidth = 1
+        binding.tilGender.boxStrokeColor = darkGreyColor
+        binding.tilGender.boxStrokeWidth = 1
+        binding.tilGoal.boxStrokeColor = darkGreyColor
+        binding.tilGoal.boxStrokeWidth = 1
+        
+        // Запускаем периодическую проверку и установку цвета для всех полей
+        colorFixHandler = android.os.Handler(android.os.Looper.getMainLooper())
+        colorFixHandler?.post(colorFixRunnable)
+        
+        // Переопределяем обработчики кликов
+        binding.etBirthDate.setOnClickListener {
+            showDatePicker()
+            // Принудительно устанавливаем цвет после клика
+            binding.tilBirthDate.post {
+                binding.tilBirthDate.boxStrokeColor = darkGreyColor
+                binding.tilBirthDate.boxStrokeWidth = 1
+            }
+        }
+        
+        binding.etGender.setOnClickListener {
+            showGenderDialog()
+            binding.tilGender.post {
+                binding.tilGender.boxStrokeColor = darkGreyColor
+                binding.tilGender.boxStrokeWidth = 1
+            }
+        }
+        
+        binding.etGoal.setOnClickListener {
+            showGoalDialog()
+            binding.tilGoal.post {
+                binding.tilGoal.boxStrokeColor = darkGreyColor
+                binding.tilGoal.boxStrokeWidth = 1
+            }
+        }
+        
+        // Переопределяем обработчики иконок
+        binding.tilBirthDate.setEndIconOnClickListener {
+            showDatePicker()
+            binding.tilBirthDate.post {
+                binding.tilBirthDate.boxStrokeColor = darkGreyColor
+                binding.tilBirthDate.boxStrokeWidth = 1
+            }
+        }
+        
+        binding.tilGender.setEndIconOnClickListener {
+            showGenderDialog()
+            binding.tilGender.post {
+                binding.tilGender.boxStrokeColor = darkGreyColor
+                binding.tilGender.boxStrokeWidth = 1
+            }
+        }
+        
+        binding.tilGoal.setEndIconOnClickListener {
+            showGoalDialog()
+            binding.tilGoal.post {
+                binding.tilGoal.boxStrokeColor = darkGreyColor
+                binding.tilGoal.boxStrokeWidth = 1
+            }
+        }
     }
     
     private var colorFixHandler: android.os.Handler? = null
@@ -98,7 +177,13 @@ class ProfileFragment : Fragment() {
             if (!isAdded || _binding == null) return
             val context = context ?: return
             val darkGreyColor = ContextCompat.getColor(context, R.color.dark_grey)
+            val whiteColor = ContextCompat.getColor(context, R.color.white)
             
+            // Принудительно устанавливаем черную обводку для всех полей
+            binding.tilHeight.boxStrokeColor = darkGreyColor
+            binding.tilHeight.boxStrokeWidth = 1
+            binding.tilWeight.boxStrokeColor = darkGreyColor
+            binding.tilWeight.boxStrokeWidth = 1
             binding.tilBirthDate.boxStrokeColor = darkGreyColor
             binding.tilBirthDate.boxStrokeWidth = 1
             binding.tilGender.boxStrokeColor = darkGreyColor
@@ -106,74 +191,15 @@ class ProfileFragment : Fragment() {
             binding.tilGoal.boxStrokeColor = darkGreyColor
             binding.tilGoal.boxStrokeWidth = 1
             
+            // Убеждаемся, что фон всегда белый для всех полей
+            binding.tilHeight.boxBackgroundColor = whiteColor
+            binding.tilWeight.boxBackgroundColor = whiteColor
+            binding.tilBirthDate.boxBackgroundColor = whiteColor
+            binding.tilGender.boxBackgroundColor = whiteColor
+            binding.tilGoal.boxBackgroundColor = whiteColor
+            
             // Продолжаем проверку каждые 50мс
             colorFixHandler?.postDelayed(this, 50)
-        }
-    }
-    
-    // Фиксация цвета границ для полей, которые не должны реагировать на выделение
-    private fun fixNonEditableFieldColors() {
-        val context = context ?: return
-        val darkGreyColor = ContextCompat.getColor(context, R.color.dark_grey)
-        
-        // Функция для принудительной установки цвета
-        val forceColor: (com.google.android.material.textfield.TextInputLayout) -> Unit = { til ->
-            til.boxStrokeColor = darkGreyColor
-            til.boxStrokeWidth = 1
-        }
-        
-        // Устанавливаем начальный цвет
-        forceColor(binding.tilBirthDate)
-        forceColor(binding.tilGender)
-        forceColor(binding.tilGoal)
-        
-        // Запускаем периодическую проверку и установку цвета
-        colorFixHandler = android.os.Handler(android.os.Looper.getMainLooper())
-        colorFixHandler?.post(colorFixRunnable)
-        
-        // Переопределяем обработчики кликов
-        binding.etBirthDate.setOnClickListener {
-            showDatePicker()
-            // Множественные попытки установить цвет
-            for (delay in listOf(0, 10, 50, 100, 200, 300)) {
-                binding.tilBirthDate.postDelayed({ forceColor(binding.tilBirthDate) }, delay.toLong())
-            }
-        }
-        
-        binding.etGender.setOnClickListener {
-            showGenderDialog()
-            for (delay in listOf(0, 10, 50, 100, 200, 300)) {
-                binding.tilGender.postDelayed({ forceColor(binding.tilGender) }, delay.toLong())
-            }
-        }
-        
-        binding.etGoal.setOnClickListener {
-            showGoalDialog()
-            for (delay in listOf(0, 10, 50, 100, 200, 300)) {
-                binding.tilGoal.postDelayed({ forceColor(binding.tilGoal) }, delay.toLong())
-            }
-        }
-        
-        // Переопределяем обработчики иконок
-        binding.tilBirthDate.setEndIconOnClickListener {
-            showDatePicker()
-            for (delay in listOf(0, 10, 50, 100, 200, 300)) {
-                binding.tilBirthDate.postDelayed({ forceColor(binding.tilBirthDate) }, delay.toLong())
-            }
-        }
-        
-        binding.tilGender.setEndIconOnClickListener {
-            showGenderDialog()
-            for (delay in listOf(0, 10, 50, 100, 200, 300)) {
-                binding.tilGender.postDelayed({ forceColor(binding.tilGender) }, delay.toLong())
-            }
-        }
-        
-        binding.tilGoal.setEndIconOnClickListener {
-            showGoalDialog()
-            for (delay in listOf(0, 10, 50, 100, 200, 300)) {
-                binding.tilGoal.postDelayed({ forceColor(binding.tilGoal) }, delay.toLong())
-            }
         }
     }
     
@@ -207,44 +233,6 @@ class ProfileFragment : Fragment() {
         }
     }
     
-    // Настройка обработчиков фокуса для выделения полей зеленым при редактировании
-    private fun setupFieldFocusHandlers() {
-        val context = context ?: return // Безопасная проверка контекста
-        
-        // Поле роста - зеленое только при редактировании
-        binding.etHeight.setOnFocusChangeListener { _, hasFocus ->
-            if (!isAdded || context == null) return@setOnFocusChangeListener
-            if (hasFocus) {
-                binding.tilHeight.boxStrokeColor = ContextCompat.getColor(context, R.color.light_green)
-                binding.tilHeight.boxStrokeWidth = 2
-            } else {
-                binding.tilHeight.boxStrokeColor = ContextCompat.getColor(context, R.color.light_grey)
-                binding.tilHeight.boxStrokeWidth = 1
-            }
-        }
-        
-        // Поле веса - зеленое только при редактировании
-        binding.etWeight.setOnFocusChangeListener { _, hasFocus ->
-            if (!isAdded || context == null) return@setOnFocusChangeListener
-            if (hasFocus) {
-                binding.tilWeight.boxStrokeColor = ContextCompat.getColor(context, R.color.light_green)
-                binding.tilWeight.boxStrokeWidth = 2
-            } else {
-                binding.tilWeight.boxStrokeColor = ContextCompat.getColor(context, R.color.light_grey)
-                binding.tilWeight.boxStrokeWidth = 1
-            }
-        }
-        
-        // Поле даты рождения - всегда черное, не меняет цвет
-        // Удаляем обработчик фокуса для этого поля
-        
-        // Поле пола - всегда черное, не меняет цвет
-        // Удаляем обработчик фокуса для этого поля
-        
-        // Поле цели - всегда черное, не меняет цвет
-        // Удаляем обработчик фокуса для этого поля
-        
-    }
     
     // Инициализация уведомлений и установка callback для обновления счетчика
     private fun initializeNotifications() {
@@ -390,7 +378,7 @@ class ProfileFragment : Fragment() {
         datePickerDialog.show()
     }
     
-    // Валидация полей роста и веса с реалистичными ограничениями
+    // Валидация полей роста, веса и возраста с реалистичными ограничениями
     private fun setupHeightWeightValidation() {
         // Валидация роста: от 50 до 250 см
         binding.etHeight.addTextChangedListener(object : TextWatcher {
@@ -398,8 +386,12 @@ class ProfileFragment : Fragment() {
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
             override fun afterTextChanged(s: Editable?) {
                 val height = s?.toString()?.toIntOrNull()
-                if (height != null && (height < 50 || height > 250)) {
-                    binding.tilHeight.error = "Рост должен быть от 50 до 250 см"
+                if (height != null) {
+                    when {
+                        height < 50 -> binding.tilHeight.error = "Рост слишком мал (минимум 50 см)"
+                        height > 250 -> binding.tilHeight.error = "Рост слишком велик (максимум 250 см)"
+                        else -> binding.tilHeight.error = null
+                    }
                 } else {
                     binding.tilHeight.error = null
                 }
@@ -412,13 +404,67 @@ class ProfileFragment : Fragment() {
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
             override fun afterTextChanged(s: Editable?) {
                 val weight = s?.toString()?.toIntOrNull()
-                if (weight != null && (weight < 20 || weight > 300)) {
-                    binding.tilWeight.error = "Вес должен быть от 20 до 300 кг"
+                if (weight != null) {
+                    when {
+                        weight < 20 -> binding.tilWeight.error = "Вес слишком мал (минимум 20 кг)"
+                        weight > 300 -> binding.tilWeight.error = "Вес слишком велик (максимум 300 кг)"
+                        else -> binding.tilWeight.error = null
+                    }
                 } else {
                     binding.tilWeight.error = null
                 }
             }
         })
+        
+        // Валидация возраста через дату рождения
+        binding.etBirthDate.addTextChangedListener(object : TextWatcher {
+            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
+            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
+            override fun afterTextChanged(s: Editable?) {
+                val dateString = s?.toString()
+                if (!dateString.isNullOrEmpty()) {
+                    validateAge(dateString)
+                } else {
+                    binding.tilBirthDate.error = null
+                }
+            }
+        })
+    }
+    
+    // Валидация возраста на основе даты рождения
+    private fun validateAge(dateString: String) {
+        try {
+            val dateFormat = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault())
+            val birthDate = dateFormat.parse(dateString)
+            
+            if (birthDate != null) {
+                val calendar = Calendar.getInstance()
+                val currentYear = calendar.get(Calendar.YEAR)
+                val currentMonth = calendar.get(Calendar.MONTH)
+                val currentDay = calendar.get(Calendar.DAY_OF_MONTH)
+                
+                calendar.time = birthDate
+                val birthYear = calendar.get(Calendar.YEAR)
+                val birthMonth = calendar.get(Calendar.MONTH)
+                val birthDay = calendar.get(Calendar.DAY_OF_MONTH)
+                
+                var age = currentYear - birthYear
+                if (currentMonth < birthMonth || (currentMonth == birthMonth && currentDay < birthDay)) {
+                    age--
+                }
+                
+                when {
+                    age < 0 -> binding.tilBirthDate.error = "Дата рождения не может быть в будущем"
+                    age > 120 -> binding.tilBirthDate.error = "Возраст слишком велик (максимум 120 лет)"
+                    age < 13 -> binding.tilBirthDate.error = "Минимальный возраст: 13 лет"
+                    else -> binding.tilBirthDate.error = null
+                }
+            } else {
+                binding.tilBirthDate.error = "Неверный формат даты"
+            }
+        } catch (e: Exception) {
+            binding.tilBirthDate.error = "Неверный формат даты (дд.мм.гггг)"
+        }
     }
 
     // Метод для сохранения профиля и возврата на главный экран
@@ -472,11 +518,45 @@ class ProfileFragment : Fragment() {
             return
         }
         
-        // Валидация даты рождения
+        // Валидация даты рождения и возраста
         if (birthDate == null) {
             Toast.makeText(
                 requireContext(),
                 "Пожалуйста, укажите дату рождения",
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+        
+        // Проверка возраста
+        val calendar = Calendar.getInstance()
+        val currentYear = calendar.get(Calendar.YEAR)
+        val currentMonth = calendar.get(Calendar.MONTH)
+        val currentDay = calendar.get(Calendar.DAY_OF_MONTH)
+        
+        calendar.time = birthDate
+        val birthYear = calendar.get(Calendar.YEAR)
+        val birthMonth = calendar.get(Calendar.MONTH)
+        val birthDay = calendar.get(Calendar.DAY_OF_MONTH)
+        
+        var age = currentYear - birthYear
+        if (currentMonth < birthMonth || (currentMonth == birthMonth && currentDay < birthDay)) {
+            age--
+        }
+        
+        if (age < 13) {
+            Toast.makeText(
+                requireContext(),
+                "Минимальный возраст: 13 лет",
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+        
+        if (age > 120) {
+            Toast.makeText(
+                requireContext(),
+                "Возраст слишком велик (максимум 120 лет)",
                 Toast.LENGTH_SHORT
             ).show()
             return
@@ -513,19 +593,37 @@ class ProfileFragment : Fragment() {
             goal = goal
         )
         
-        // Сохранение через WebAPI в фоновом потоке
+        // Заглушка для сохранения с анимацией
         viewLifecycleOwner.lifecycleScope.launch {
             try {
                 // Проверяем, что view еще существует
                 if (_binding == null) return@launch
                 
+                // Анимация нажатия кнопки
+                val scaleX = ObjectAnimator.ofFloat(binding.btnConfirm, "scaleX", 1f, 0.95f, 1f)
+                val scaleY = ObjectAnimator.ofFloat(binding.btnConfirm, "scaleY", 1f, 0.95f, 1f)
+                scaleX.duration = 150
+                scaleY.duration = 150
+                scaleX.start()
+                scaleY.start()
+                
                 // Показываем индикатор загрузки
                 binding.btnConfirm.isEnabled = false
                 binding.btnConfirm.text = "Сохранение..."
+                binding.btnConfirm.alpha = 0.7f
                 
-                // Сохраняем данные через WebAPI
+                // Симулируем сохранение (заглушка)
+                kotlinx.coroutines.delay(1500) // Задержка для демонстрации процесса
+                
+                // Проверяем, что view еще существует после задержки
+                if (_binding == null) return@launch
+                
+                // Заглушка: всегда успешное сохранение
+                // В реальном приложении здесь будет вызов API
                 val result = withContext(Dispatchers.IO) {
-                    profileApiService.saveProfile(profileData)
+                    // Симуляция сохранения
+                    kotlinx.coroutines.delay(500)
+                    Result.success(Unit)
                 }
                 
                 // Проверяем, что view еще существует после выполнения корутины
@@ -533,14 +631,29 @@ class ProfileFragment : Fragment() {
                 
                 // Обрабатываем результат
                 result.getOrNull()?.let {
-                    // Успешное сохранение
+                    // Успешное сохранение с анимацией
+                    binding.btnConfirm.text = "Сохранено!"
+                    binding.btnConfirm.alpha = 1f
+                    
+                    // Анимация успеха
+                    val successScaleX = ObjectAnimator.ofFloat(binding.btnConfirm, "scaleX", 1f, 1.05f, 1f)
+                    val successScaleY = ObjectAnimator.ofFloat(binding.btnConfirm, "scaleY", 1f, 1.05f, 1f)
+                    successScaleX.duration = 300
+                    successScaleY.duration = 300
+                    successScaleX.start()
+                    successScaleY.start()
+                    
                     Toast.makeText(
                         requireContext(),
                         "Профиль успешно сохранен",
                         Toast.LENGTH_SHORT
                     ).show()
                     
-                    // Возвращаемся на главный экран
+                    // Возвращаемся на главный экран через 1 секунду
+                    kotlinx.coroutines.delay(1000)
+                    
+                    if (_binding == null) return@launch
+                    
                     activity?.let {
                         if (it is com.nutritionhelper.ui.main.MainActivity && isAdded) {
                             it.loadHomeFragment()
@@ -558,6 +671,7 @@ class ProfileFragment : Fragment() {
                     // Восстанавливаем кнопку
                     binding.btnConfirm.isEnabled = true
                     binding.btnConfirm.text = "Подтвердить"
+                    binding.btnConfirm.alpha = 1f
                 }
             } catch (e: Exception) {
                 // Проверяем, что view еще существует
@@ -572,14 +686,14 @@ class ProfileFragment : Fragment() {
                 
                 binding.btnConfirm.isEnabled = true
                 binding.btnConfirm.text = "Подтвердить"
+                binding.btnConfirm.alpha = 1f
             }
         }
     }
 
     // Анимация элементов при загрузке экрана
     private fun animateViewsOnLoad() {
-        // Анимация заголовка (сверху вниз)
-        // Анимация кнопки уведомлений
+        // Анимация кнопки уведомлений (слева)
         binding.btnNotifications.alpha = 0f
         binding.btnNotifications.translationX = -30f
         binding.btnNotifications.animate()
@@ -589,16 +703,18 @@ class ProfileFragment : Fragment() {
             .setInterpolator(android.view.animation.DecelerateInterpolator())
             .start()
         
-        // Анимация заголовка
+        // Анимация заголовка (по центру)
         binding.tvProfileTitle.alpha = 0f
+        binding.tvProfileTitle.translationY = -20f
         binding.tvProfileTitle.animate()
             .alpha(1f)
+            .translationY(0f)
             .setDuration(300)
             .setStartDelay(100)
             .setInterpolator(android.view.animation.DecelerateInterpolator())
             .start()
         
-        // Анимация иконки настроек
+        // Анимация иконки настроек (справа)
         binding.ivSettings.alpha = 0f
         binding.ivSettings.translationX = 30f
         binding.ivSettings.animate()

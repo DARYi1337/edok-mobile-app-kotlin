@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_confirmation_code.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\activity_confirmation_code.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_camera.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\activity_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_tracker.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\fragment_tracker.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_subscription.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\activity_subscription.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_ai_assistant.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\activity_ai_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_aggregator.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\fragment_aggregator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\dialog_logout_confirmation.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\dialog_logout_confirmation.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/item_message_ai.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/item_message_ai.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\item_notification.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\item_message_user.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\item_message_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_notifications.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\fragment_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\item_message_ai.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\item_message_ai.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/item_message_user.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/item_message_user.xml"
+    },
+    {
+        "merged": "com.nutritionhelper.app-mergeDebugResources-52:/layout/fragment_notifications.xml",
+        "source": "com.nutritionhelper.app-main-55:/layout/fragment_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_calculator.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\fragment_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\fragment_settings.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-mergeDebugResources-52:\\layout\\activity_ai_chat.xml",
+        "source": "C:\\Users\\Doctor\\.gradle\\daemon\\9.0-milestone-1\\com.nutritionhelper.app-main-55:\\layout\\activity_ai_chat.xml"
+    }
+]
